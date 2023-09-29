@@ -1,0 +1,1 @@
+Journal réflexif sur les aspects design du jeu en développement
