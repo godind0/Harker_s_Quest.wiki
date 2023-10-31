@@ -19,7 +19,7 @@ Peter Hawkins reçoit un télégramme du comte Dracula, suggérant une visite, i
 * Pièce notable : Pierre de Rosette, sculpture du Parthenon, livres de la bibliothèque de George III
 * Salle de lecture, accessible seulement avec un ‘reader’s ticket’. Fourni une chaise, un bureau pliable, une étagère à livres, des stylos et de l’encre, un ‘blotting pad’, un peg pour y mettre son chapeau
 ### Selon les notes de Stoker, les livres consultés par Harker seraient :
-* Transylviania, its products and its people (Charles Boner, 1865)
+* Transylvania, its products and its people (Charles Boner, 1865)
 * Round About the Carpathians (Andrew F. Cross, 1878)
 * “Magiarland”: Being the Narrative of our Travels Through the Highlands and the Lowlands of Hungary (Carpathian Society, 1881)
 * On the Track of the Crescent: Erratic Notes from the Pireaus to Pesth (Major E.C. Johnson, 1885)
@@ -28,4 +28,13 @@ Peter Hawkins reçoit un télégramme du comte Dracula, suggérant une visite, i
 #### Pas dans la liste, mais qui existe et qui pourrait être pertinent :)
 * The Evil Eye (Frederick Thomas Elworthy, 1895). Contient des gestes de nature superstitieuse (des wards) dont le Mano cornuta (horned hand, ward contre le evil eye) et le Mano fica (poing avec le pouce sortant entre l’index et le majeur, geste de défiance contre la sorcellerie). Ces deux gestes seront faits par les Bristritziens quand Harker monte à bord du coach vers le château et que la populace le croit associé au vampire.
 * The Book of Were-Wolves (Sabine-Baring-Gould, 1865 - https://www.gutenberg.org/cache/epub/5324/pg5324-images.html - Dracula est décrit, plus tard, comme ayant plusieurs caractéristiques des loups-garous, dont les dents ‘en santé pour qqn de son âge’/aux canine protubérant par-dessus ses lèvres, ses mains poilus au centre de la paume, ses ongles pointus et un unibrow.)
+
+## Autres callbacks intéressants
+* JHarker parle du « London cat’s meat », le cat’s meat man est une tradition londonienne de vendre des morceaux de viandes sur des pics pour donner aux chats (à inclure d’une manière ou d’un autre, mais des recherches sont nécessaires) pour parler de l’assemblage des morceaux de visandes dans le ‘robber steak’ qu’on lui sert au souper à Bistritz (juste avant son départ en coach vers le château)
+* JHarker rencontre un ‘London Directory’ ainsi qu’un ‘Whitaker Almanac’, un ‘Law List’ (une liste des avocats et juges britannique) ‘Red Book’ (une liste de tous les assets du gouvernement, de ses officiers et de ses pensionnaires) et un ‘Blue Book’ (publication gouvernementale britannique) au château de Dracula, il serait intéressant d’avoir quelque chose à faire faire à Jonathan avec le Directory, Law List ou un Red Book pendant qu’il est à Londres, pour faire un callback.
+* Dracula lit un Bradshaw’s General Railway and Steam Navigation Guide for Great Britain and Ireland au chapitre 2, il s’agit d’un guide du système ferroviaire en Grande Bretagne. Peut-etre qu’on pourrait l’inclure dans les affaires de Harker à Exeter (pour prévoir son voyage à Londres) et le faire mystérieusement disparaitre quand le comte le lira plus tard…
+* Juste avant de partir de Londres, JHarker apprends que son examen pour devenir ‘Sollicitor’ est un succès (il ne serait donc plus seulement un ‘clerk’ à partir de là. Le roman ne dit pas comment il l’a appris.
+* Dracula fait affaire avec Coutts & Co, une banque londonienne.
+
+# 25 avril 1897 : 8h05AM JHARKER part pour Paris (depuis Londres) --- Fin du premier OPUS
 
