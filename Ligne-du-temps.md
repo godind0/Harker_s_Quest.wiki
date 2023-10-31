@@ -59,7 +59,7 @@ Assistante institutrice (on ne trouve pas le nom de l’école [on suggère qu�
 * Connait un type de notation ‘shorthand’ que Jonathan connait également. Jonathan pourrait lui écrire en utilisant ce language ‘secret’
 * Est fiancée à Jonathan
 * Note: Le dernier trimestre d’école (nommé Trinity semester) se termine à la mi-juin, Mina prévoit d’aller visiter Lucy à leur résidence à Whitby, à bord de la mer durant l’été. Il ne semble pas clair pourquoi elle assume qu’elle sera seule à ce point-là, vu que ça prend qq jours pour revenir de Transylvanie (le 9 mai, elle écrit même qu’elle s’attend au retour de JHarker « d’ici une semaine »), qu’elle devait marier Jonathan lorsqu’il devient sollicitor (son examen est réussi avant son départ de Londres).
-
+###Autres personnages de l'histoire
 #### R.M. Renfield
 N’est pas un agent ni un clerk de chez Hawkins, seulement un patient de Seward qui devient psychiquement « attuned » à Dracula
 #### Lucy Westenra
