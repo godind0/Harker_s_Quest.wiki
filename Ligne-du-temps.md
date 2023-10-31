@@ -48,5 +48,29 @@ Peter Hawkins reçoit un télégramme du comte Dracula, suggérant une visite, i
 * Brosse à cheveux
 * Caméra Kodak-Eastman
 
+## Personnages à mettre en scène
+### Jonathan Harker
+On devrait mettre en scène le talent d’Harker avec les chiffres, il remarquera (au ch4) les dates de centaines de pièces d’ors et le fait qu’il y avait 50 boites de terre.
+### Peter Hawkins 
+* Correspondance avec le compte pour l’acquisition d’une propriété à Londres. Mentionne que l’agent ne doit pas parler Allemand. On le répète souvent dans les notes, mais le « chauffeur » de calèche (Dracula lui-même selon les interprétations) parle à Harker en Allemand (voir page 36). Note : le chauffeur lui offre du brandy (sous son siege) et une cape, mais Harker ne lui parle pas et ne prend pas le brandy. On peut supposé que Dracula le teste et Harker le satisfait en ayant l’air de rien comprendre). Mentionne vouloir acquérir une propriété dans les « greener pastures of England » (ironique vu que la Transylvanie est entourrée de bois ; certains experts attribut son désir au fait que les Transylvaniens n’ont plus peur de lui car ils sont équippés de symboles de protection en tout temps [voir page 35, note 59]) 
+* Harker considère Hawkins un “faithful friend and second-father”
+### Mina (Wilhelmina Murray)
+Assistante institutrice (on ne trouve pas le nom de l’école [on suggère qu’elle a été élève à l’école à laquelle elle travaille maintenant, avec Lucy et Kate] ni celui de son employeure ; Lucy l’appelle « Madame » (orthographe francophone) dans les notes.
+* Connait un type de notation ‘shorthand’ que Jonathan connait également. Jonathan pourrait lui écrire en utilisant ce language ‘secret’
+* Est fiancée à Jonathan
+* Note: Le dernier trimestre d’école (nommé Trinity semester) se termine à la mi-juin, Mina prévoit d’aller visiter Lucy à leur résidence à Whitby, à bord de la mer durant l’été. Il ne semble pas clair pourquoi elle assume qu’elle sera seule à ce point-là, vu que ça prend qq jours pour revenir de Transylvanie (le 9 mai, elle écrit même qu’elle s’attend au retour de JHarker « d’ici une semaine »), qu’elle devait marier Jonathan lorsqu’il devient sollicitor (son examen est réussi avant son départ de Londres).
+
+#### R.M. Renfield
+N’est pas un agent ni un clerk de chez Hawkins, seulement un patient de Seward qui devient psychiquement « attuned » à Dracula
+#### Lucy Westenra
+Amie de Mina depuis l’enfance
+Sa famille a deux résidences, une à Londres (Hillingham, 17 Chatham street [mais on apprend plus tard que c’est dans le Nord de la ville et il n’y a pas de Chatham street là]) et une à Whitby (House at the Crescent)
+#### Sir Robert Parton : président de la Law Society
+A écrit la lettre de référence présentant le compte à Peter Hawkins)
+#### Kate Reed, « schoolfellow » de Mina et, probablement, de Lucy
+* Amie de Lucy, entretien une correspondance avec elle aussi (comme Mina)
+* Semble travailler à la même école que Mina, du moins elle est très au courant des rencontres entre Mina et Jonathan à l’école
+
+
 # 25 avril 1897 : 8h05AM JHARKER part pour Paris (depuis Londres) --- Fin du premier OPUS
 
