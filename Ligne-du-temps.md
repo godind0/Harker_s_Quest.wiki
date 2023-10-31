@@ -75,3 +75,4 @@ A écrit la lettre de référence présentant le compte à Peter Hawkins)
 
 # 25 avril 1897 : 8h05AM JHARKER part pour Paris (depuis Londres) --- Fin du premier OPUS
 
+Pour la suite : [Suivre l'URL](https://github.com/godind0/Harker_s_Quest/wiki/%C3%89v%C3%A9nements-futurs-(apr%C3%A8s-Harker's-Quest))
