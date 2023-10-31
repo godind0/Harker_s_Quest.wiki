@@ -36,5 +36,17 @@ Peter Hawkins reçoit un télégramme du comte Dracula, suggérant une visite, i
 * Juste avant de partir de Londres, JHarker apprends que son examen pour devenir ‘Sollicitor’ est un succès (il ne serait donc plus seulement un ‘clerk’ à partir de là. Le roman ne dit pas comment il l’a appris.
 * Dracula fait affaire avec Coutts & Co, une banque londonienne.
 
+## Objets probablement utilisé par JHarker :
+* Un journal intime
+* Un ‘Beadecker’ : livre de voyage
+* L’article « Transylvanian Superstitions » par Emily Gerard, 1885
+* Une montre
+* Des allumettes (Harker fume le cigar après le souper, je suppose qu’on devrait lui donner des cigars aussi)
+* Un ‘polyglot dictionary’ Anglais-Allemand
+* La lettre de Peter Hawkins à l’intention de Dracula
+* Rasoir et petit miroir de voyage (little shaving glass)
+* Brosse à cheveux
+* Caméra Kodak-Eastman
+
 # 25 avril 1897 : 8h05AM JHARKER part pour Paris (depuis Londres) --- Fin du premier OPUS
 
