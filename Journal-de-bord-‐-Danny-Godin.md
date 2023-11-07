@@ -47,3 +47,24 @@ Sinon, nos discussions nous ont menés à une catégorisation des défis des jeu
 * **Suivre la procédure** : cet aspect était plus souvent lié à la protection contre le piratage, forçant les joueurs à utiliser le manuel d'instruction (qui coûtait cher à photocopier) pour réussir certains défis.
 * **_Inventory puzzles_** : Trouver le bon objet à utiliser au bon endroit est un défi classique et se retrouve souvent au centre de la progression et de la _gameplay loop_ des jeux d'aventure graphique de l'époque. On s'en servait pour amener les joueur·se·s à explorer et découvrir tous les recoins de l'univers accessible.
 * **Éviter le danger** : Quoiqu'en dehors de la boucle de progression, les dangers étaient des créatures qui apparaissaient soudainement et forçaient les joueur·se·s à sortir de l'endroit rapidement (sous peine de devoir 'recharger la partie').
+
+## Après la séance de travail
+Nos discussions ont été particulièrement fructueuses. Il est clair que nous tentons de récupérer les éléments les plus intéressants du projet préalablement mentionnés. J'ai également décidé de reprendre le même projet AGS.
+
+Nous avons dressé une liste exhaustive des scènes en effectuant des cycles de conception, en partant du lieu (le fond à dessiner), en passant par ce qui s'y déroule et en définissant les objectifs. Les détails restent encore flous, mais je crois que Mathieu pourra facilement créer des organigrammes pour chaque scène, ce qui guidera la production et la programmation.
+
+Justin semble satisfait des personnages et établit déjà une ligne directrice de qualité pour les environnements. Il se montre optimiste quant à la possibilité de produire rapidement toutes les scènes en adaptant l'architecture et en ajoutant des éléments pour les personnaliser.
+
+Nous disposons donc d'une liste d'emplacements, de défis, de personnages et d'objets. Aucun des défis ne me semble s'écarter des mécaniques que j'avais déjà mises en place dans ma première version du jeu. Il s'agira de modulariser le code pour l'adapter à toutes les situations.
+
+J'ai rédigé le manifeste artistique pour le jeu. L'exercice est intéressant, mais je ne sais pas encore dans quelle mesure nous réussirons à nous y référer (ni comment). Une partie essentielle de la rédaction, selon moi, a consisté à mettre en avant certains mots pour en faire des piliers du design. Ceux-ci sont : perspectives individuelles, actions tangibles, atmosphère, destin inévitable, utilisation des thèmes et processus d'adaptation. Nous n'avons pas eu de grand débat sur le contenu du manifeste. Mes co-créateurs admettent ne pas être suffisamment familiers avec le processus pour savoir s'il est bon ou non. Je ne me sentais pas très compétent pour le faire non plus. Je crois que plus nous avancerons, plus la comparaison avec le développement deviendra intéressante.
+
+Lors de mon travail en solo, j'ai remarqué quelques éléments manquants, principalement en réfléchissant, scène par scène, au déroulement de l'action. J'ai pu identifier certains personnages manquants (que nous avions oubliés parce qu'ils représentent essentiellement la scène, comme le caissier du télégraphe, par exemple) et des objets que j'ai développés (chaque ticket de train, chaque photo, etc.).
+
+Étant donné que le travail en est encore à un stade préliminaire, il sera intéressant d'essayer de l'expliquer à notre collègue de Concordia, Jonathan Lessard, lors de la réunion de la semaine prochaine.
+
+### En résumé :
+* Nous avons conçu l'ensemble du jeu en survol.
+* Nous avons établi une liste des éléments à créer.
+* J'ai rédigé le manifeste, mais nous sommes encore incertains quant à son incidence.
+* J'ai créé des espaces réservés dans AGS pour les pièces, les objets et les vues (j'ai oublié de créer les personnages, mais je pourrai m'en occuper lorsque j'aurai du temps libre).
