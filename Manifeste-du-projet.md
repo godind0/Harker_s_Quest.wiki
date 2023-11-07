@@ -1,0 +1,1 @@
+Conformément à la MDM, un manifeste est produit pour le projet
