@@ -87,3 +87,25 @@ Je remarque ma tendance à complexifier les opportunités d'utilisation des méc
 ### À faire aujourd'hui (en PM)
 On (Justin, Mathieu et moi) a discuté au cours de la semaine des choses à faire aujourd'hui. En plus du _kick-off meeting (KOM)_ auquel nous avons convié mon collègue Jonathan, collaborateur rattaché au projet _Game as Research_, nous voulions discuter des entrées de journaux réflexifs de chacun et des messages de commit, question d'aligner nos méthodes.
 Je crois qu'on aura besoin d'un modèle conceptuel pour bien réfléchir. Je proposerai, pour l'instant, les 'paronymes du projet' de Boutinet qui me semble être une manière claire de réfléchir aux accomplissements et réorientations du projet.
+
+# 15 novembre 2024
+Cette entrée de journal est mise en ligne plus tard que prévue, vu que l'équipe a travaillé jusqu'à 17h sans remarquer l'avancement du temps. On aura besoin d'une alarme pour s'assurer qu'on se garde du temps pour prendre des notes.
+
+## KOM (du 14 nov)
+Nous avons eu le KOM et quelques suggestions fort pertinentes en sont ressorties, dont certaines sur la manière dont Jonathan organise sa documentation pour les jeux d'aventure. Nous lui avons montré le flowchart en détails, mais le modèle d'interaction en survol. Le "modèle d'interaction" était fait sur Miro, il incluait les villes, les endroits à visiter et ce qu'il y avait à faire pour avancer le jeu. La première suggestion de Jonathan, de faire la liste des endroits et objets interactifs était donc à moitié répondue en utilisant ce modèle. Il nous a aussi suggéré d'utiliser du texte en point-form pour détailler les étapes de puzzle. Son argument, fort utile, est que le scénario d'un jeu d'aventure est essentiellement le même que le déroulement du jeu. Mathieu a pris la suggestion à cœur et s'est mis à la définition de chacun des puzzles, en ordre chronologique. Finalement, Jonathan nous a proposé de diviser les éléments de solutions d'un puzzle sur plusieurs endroits et de permettre de résoudre certains puzzles en parallèle. Pour l'instant, on n'en est pas là, mais je crois que ça viendra. Julien a présenté sa liste et son moodboard. Jonathan lui a proposé de considérer les personnages qui ne bougent pas trop comme des éléments de décor. Je ne sais pas si cette suggestion pourra nous sauver du temps, mais je comprends bien pourquoi ce pourrait être utile.
+
+## Programmation
+### Puzzle de propriétés
+J'ai pu discuter avec Mathieu suite au _KOM_ et nous avons révisé le _puzzle_ des propriétés du proto initial. Nous avons décidé de réduire le nombre de fausses propriétés, mais j'ai encore des doutes que ce soit le meilleur choix. Des _bugs_ de génération procédurale apparaissent dans les démos donc il faudra au moins réparer ça. Qui plus est, je découvre des notes dans le code qui ne sont pas du tout rassurantes. 
+### _Wait_
+J'ai complété une première version de la mécanique d'attente. Elle est liée au mot-clé : "_Wait_" et permet d'attendre un certain nombre de temps ou jusqu'à une telle heure. Ça semble fonctionner, mais il reste à l'intégrer au déroulement du jeu. 
+### _Classify_
+Mathieu m'a proposé de créer un mini-jeu de classification de papiers. J'ai proposé un premier _flowchart_ sur le MIRO qui impliquait une interface de choix de paperasse en étape 1 et une classification en étape 2 (puis une validation). 
+De manière plus simple, j'ai implémenté une propriété qui regroupe les éléments d'un item d'inventaire. Par exemple, l'item '_legal papers_' qui est un _inventory item_ du jeu est maintenant lié à un dictionnaire de papiers légaux (notamment '_Title page_', '_Articles_' et '_Signatures_'). 
+Créer une famille de paperasse classable implique les implémentations suivantes : 
+* Créer un dictionnaire (_unsorted_) dans le global script
+* Créer un _set_ (_unsorted_) soluce dans le global script avec les titres de document DANS le bon ordre.
+* Mettre la propriété '_invContext_' de l'item d'inventaire à '_Classify_'
+* Ajuster les fonctions '_interact_' (_case 'organise'_), '_btnInvContext_OnClick_', '_lbClassifiable_OnSelectionChanged_', '_btnClassifyUP_OnClick_', '_btnClassifyDOWN_OnClick_', '_addClassifiableFile_', '_btnClassifyFILEIT_OnClick_' pour inclure la référence à la _fileFamily_ (la _file family_ doit utiliser le nom de l'item, exactement pareil). 
+
+J'avoue que j'avais mes doutes quant à l'expérience que pourrait donner cet interface, mais l'exercice de lire les descriptions de chaque article et les bouger d'haut en bas est définitivement plaisant, d'une manière rappelant celle d'un casse-tête _jigsaw_.
