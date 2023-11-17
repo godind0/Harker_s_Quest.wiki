@@ -110,7 +110,7 @@ Créer une famille de paperasse classable implique les implémentations suivante
 
 J'avoue que j'avais mes doutes quant à l'expérience que pourrait donner cet interface, mais l'exercice de lire les descriptions de chaque article et les bouger d'haut en bas est définitivement plaisant, d'une manière rappelant celle d'un casse-tête _jigsaw_.
 
-# 17 novemrbe 2024
+# 17 novembre 2024
 J'ai voulu peaufiner quelques aspects du prototype et je me suis engagé dans un trou de lapin qui a finalement duré trois jours. 
 ## Refonte du système d'assortiment de propriétés
 Mon intention était de corriger le système pour trouver les propriétés. Le système en place était fragile, produisait de fausses données et n'était pas commode à modifier. Malheureusement, mon peaufinage s'est transformé en refonte complète. 
