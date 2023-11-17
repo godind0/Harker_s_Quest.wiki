@@ -109,3 +109,17 @@ Créer une famille de paperasse classable implique les implémentations suivante
 * Ajuster les fonctions '_interact_' (_case 'organise'_), '_btnInvContext_OnClick_', '_lbClassifiable_OnSelectionChanged_', '_btnClassifyUP_OnClick_', '_btnClassifyDOWN_OnClick_', '_addClassifiableFile_', '_btnClassifyFILEIT_OnClick_' pour inclure la référence à la _fileFamily_ (la _file family_ doit utiliser le nom de l'item, exactement pareil). 
 
 J'avoue que j'avais mes doutes quant à l'expérience que pourrait donner cet interface, mais l'exercice de lire les descriptions de chaque article et les bouger d'haut en bas est définitivement plaisant, d'une manière rappelant celle d'un casse-tête _jigsaw_.
+
+# 17 novemrbe 2024
+J'ai voulu peaufiner quelques aspects du prototype et je me suis engagé dans un trou de lapin qui a finalement duré trois jours. 
+## Refonte du système d'assortiment de propriétés
+Mon intention était de corriger le système pour trouver les propriétés. Le système en place était fragile, produisait de fausses données et n'était pas commode à modifier. Malheureusement, mon peaufinage s'est transformé en refonte complète. 
+De manière intéressante, le temps requis pour refaire le système a été beaucoup moins long qu'à son inception. Je suppose que ça devrait être évident, mais comme on essaie souvent de 'sauver' ce qui est fait et de ne jamais refaire de zéro dans nos projets avec les étudiant.e.s, je découvre des avantages notables : 
+* l'intégration avec les autres systèmes est beaucoup plus élégante,
+* la gestion des échecs est mieux cernée,
+* les modifications sont plus rapides (vu qu'elles sont mieux prévues). 
+Le système est plus fluide à l'exécution des puzzles par les joueur.se.s sans perdre de son expérience très bureaucratique. 
+## Déplacements
+Fort de mon flow de travail, j'en ai aussi profité pour changer le mode de navigation et son intégration avec la mécanique de temps. 
+On était arrivé rapidement à la conclusion que la création de la carte de Londres pour gérer le déplacement de notre protagoniste serait trop fastidieuse, donc elle a été remplacée par une interface de dialogue qui s'auto-gère.
+On pourra maintenant simplement ajouter et retirer des destinations au moment où Jonathan découvre qu'il devrait y aller. On pourra donc faire un test avec mes collègues dès mardi à 13h pour établir que tout se déroule comme prévu.
