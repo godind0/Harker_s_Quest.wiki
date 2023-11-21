@@ -33,16 +33,16 @@ En repassant dans le jeu, j’ai aussi constaté que la perspective de l’appar
 
 # 21 Novembre 2023 : Gare d'Exeter (Suite), Gare de Londres & Personnages
 - Environnement de la gare d'Exeter (Suite)
-* Guichet de la gare Exeter
+- * Guichet de la gare Exeter
 - * Agent de train d’Exeter
--*  Entrée de café de la gare
+- *  Entrée de café de la gare
 - * Table, chaise, tasse et menu du café
--*  Mina assise
+- *  Mina assise
 - Environnement de la gare de Londres
 - * Guichet de la gare Londres
 - * Agent de train de Londres
-* Début design de cheval
-* Conducteur de cabby
+- * Début design de cheval
+- * Conducteur de cabby
 
 Avec la base de l’environnement de la gare d’Exeter de la semaine dernière, je pouvais maintenant la meubler avec le guichet, l’agent, et le café où on rencontre Mina.
 
