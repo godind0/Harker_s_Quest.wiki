@@ -46,12 +46,12 @@ En repassant dans le jeu, j’ai aussi constaté que la perspective de l’appar
 
 Avec la base de l’environnement de la gare d’Exeter de la semaine dernière, je pouvais maintenant la meubler avec le guichet, l’agent, et le café où on rencontre Mina.
 
--	Afin d’économiser du temps, j’ai décidé que le café se trouve dans la gare, avec un petit espace devant l’entrée avec tables et chaises inspirées de café parisien victorien.
+-	Afin d’économiser du temps, j’ai décidé que le café se trouve dans la gare, avec un petit espace devant l’entrée avec tables et chaises inspirées de café parisien victorien, sans pouvoir y entrer.
 
--	Le modèle du personnage de Mina a été créé à partir de l’asset de Harker assis. Elle n’aura pas besoin de bouger.
+-	Le modèle du personnage de Mina a été créé à partir de l’asset de Harker assis. Elle n’aura pas besoin de bouger ce qui me simplifie la tâche.
 
 Une fois les assets de la gare d’Exeter terminés, je devais commencer ceux de Londres. En réutilisant la base de l’environnement d’Exeter, j’ai changé pour une autre palette de couleur et ajusté quelques détails, encore une fois à des fins d’économie de temps.
 
--	Pour la palette de couleurs de la gare de Londres, je voulais quelque chose de plus sobre et sale. Je souhaitais que le/la joueur.euse assiste tranquillement à un changement de thème, de plus en plus vers le lugubre.
+-	Pour la palette de couleurs de la gare de Londres, je voulais quelque chose de plus sobre et sale. Je souhaitais que le/la joueur.euse assiste tranquillement à un changement de thème, de plus en plus lugubre.
 
 … Suite à venir
