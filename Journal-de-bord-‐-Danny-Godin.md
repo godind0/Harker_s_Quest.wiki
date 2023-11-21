@@ -123,3 +123,17 @@ Le système est plus fluide à l'exécution des puzzles par les joueur.se.s sans
 Fort de mon flow de travail, j'en ai aussi profité pour changer le mode de navigation et son intégration avec la mécanique de temps. 
 On était arrivé rapidement à la conclusion que la création de la carte de Londres pour gérer le déplacement de notre protagoniste serait trop fastidieuse, donc elle a été remplacée par une interface de dialogue qui s'auto-gère.
 On pourra maintenant simplement ajouter et retirer des destinations au moment où Jonathan découvre qu'il devrait y aller. On pourra donc faire un test avec mes collègues dès mardi à 13h pour établir que tout se déroule comme prévu.
+# 21 novembre 2024
+Je sens que le projet avance sur ses rails. Ce matin, j'ai voulu faire un brin de développement, mais je n'ai pas trouvé grand-chose à peaufiner. Cela me semble être une bonne nouvelle, car nous pourrons commencer à avancer de manière plus synchronisée.
+Nous commençons à accumuler les personnages et les interactions, ajoutant du temps de jeu. Il faudra que j'introduise une manière de tricher pour pouvoir tester plus facilement chacune des étapes.
+
+## Éclair et assombrissement
+En réfléchissant au projet durant la semaine, j'ai réalisé que nous avions ignoré l'un de nos objectifs qui était de rendre la progression oppressive à chaque fois que Harker se rapproche de sa destinée. Je me suis dit que lorsqu'il se fait donner la tâche de trouver une propriété pour Dracula, on devrait ressentir un changement dans l'atmosphère.
+
+J'ai donc créé un _GUI_ foncé, presque transparent que l'on peut modifier pour réduire la lumière. De même, j'ai installé un _flash_ dans la fenêtre du bureau et scripté une scène pour attirer l'attention du ou de la joueuse sur le changement. Je n'ai pas très bien testé le contenu ajouté, on pourra voir si c'est remarquable ou au moins intéressant lorsqu'on en sera à une version complète.
+
+## Ticket de train
+J'ai créé une interface permettant de choisir le ticket de train que l'on veut. Vu les efforts qu'on a mis à garder le jeu au plus proche du roman et de la réalité possible, j'ai parcouru l'internet à la recherche des cédules de train Exeter-Londres de 1893, j'ai pu trouver celle de 1895, ce qui me semblait suffisamment proche. La distribution des heures m'a fait réaliser que le défi de temps était intéressant (Jonathan devra arriver au bon moment à la gare) pour arriver dès que possible à Londres. Je trouve que ce choix, même s'il a peu de conséquences, donne une illusion de contrôle aux joueur.se.s et les récompense d'avoir réussi les défis rapidement. Ça aura aussi une incidence intéressante sur le temps disponible à Londres (on doit avoir complété tous les défis liés à Carfax avant 16h, du moins c'est ce que j'ai scripté pour l'instant, il faudra mettre Mathieu dans le coup).
+
+## Gare
+Justin a complété une première version de la gare, ce qui me permet de contextualiser l'interface d'achat de ticket et de mettre en place le système pour prendre le train. Il reste toutefois Mina à intégrer, ainsi que leur conversation. Je pourrai y consacrer du temps cette semaine.
