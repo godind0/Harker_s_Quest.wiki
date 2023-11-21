@@ -29,3 +29,29 @@ En suivant l'ordre chronologique des endroits visités par le/la joueur.euse, je
 En repassant dans le jeu, j’ai aussi constaté que la perspective de l’appartement et du cabinet était trop étirée. Nous avions de la difficulté à percevoir les éléments de décors dans les pièces. J’ai donc décidé de réduire la distance des pièces tout en conservant l’illusion qu’il s’agit de grandes salles.
 
 - Pour le futur, les prochaines pièces intérieures comme celles-ci auront donc une perspective moins forte et des bordures noires de chaque côté de l’écran.
+
+
+# 21 Novembre 2023 : Gare d'Exeter (Suite), Gare de Londres & Personnages
+- Environnement de la gare d'Exeter (Suite)
+* Guichet de la gare Exeter
+- * Agent de train d’Exeter
+-*  Entrée de café de la gare
+- * Table, chaise, tasse et menu du café
+-*  Mina assise
+- Environnement de la gare de Londres
+- * Guichet de la gare Londres
+- * Agent de train de Londres
+* Début design de cheval
+* Conducteur de cabby
+
+Avec la base de l’environnement de la gare d’Exeter de la semaine dernière, je pouvais maintenant la meubler avec le guichet, l’agent, et le café où on rencontre Mina.
+
+-	Afin d’économiser du temps, j’ai décidé que le café se trouve dans la gare, avec un petit espace devant l’entrée avec tables et chaises inspirées de café parisien victorien.
+
+-	Le modèle du personnage de Mina a été créé à partir de l’asset de Harker assis. Elle n’aura pas besoin de bouger.
+
+Une fois les assets de la gare d’Exeter terminés, je devais commencer ceux de Londres. En réutilisant la base de l’environnement d’Exeter, j’ai changé pour une autre palette de couleur et ajusté quelques détails, encore une fois à des fins d’économie de temps.
+
+-	Pour la palette de couleurs de la gare de Londres, je voulais quelque chose de plus sobre et sale. Je souhaitais que le/la joueur.euse assiste tranquillement à un changement de thème, de plus en plus vers le lugubre.
+
+… Suite à venir
