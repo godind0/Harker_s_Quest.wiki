@@ -22,10 +22,10 @@ J’ai commencé une collection d’images de référence, tant pour le style vi
 - Environnement de la gare d'Exeter
 - Ajustement environnement de l'Apart d’Harker et le cabinet d'Hawkins
 
-En suivant l'ordre chronologique des endroits visités par le/la joueur.euse, je devais maintenant planifier l'environnement de la gare d'Exeter. Pour la composition de l’endroit, je pouvais y aller avec quelque chose de plus plat, par exemple un seul mur. Ceci me permettait ainsi de sauver du temps à essayer de créer une perspective comme on retrouve dans les pièces plus closes (ex : l’appartement d’Harker). Un seul mur de fond me permettait aussi d’étaler les éléments importants de façon clair. L’entré du quai d’embarquement, le guichet et le café.
+En suivant l'ordre chronologique des endroits visités par le/la joueur.euse, je devais maintenant planifier l'environnement de la gare d'Exeter. Pour la composition de l’endroit, je pouvais y aller avec quelque chose de plus plat, par exemple un seul mur. Ceci me permettait ainsi de sauver du temps à essayer de créer une perspective comme on retrouve dans les pièces plus closes (ex : l’appartement d’Harker). Un seul mur de fond me permettait aussi d’étaler les éléments importants de façon claire. L’entrée du quai d’embarquement, le guichet et le café.
 
 - En dessinant, je devais aussi effectuer mes recherches sur le style architectural de l’époque pour m’assurer de la légitimité de mon travail. L’environnement que j’ai dessiné est un amalgame de référence que j’ai conservé sur notre Miro et qui me resservira pour plus tard, notamment pour la maison Carfax et le British Museum.
 
 En repassant dans le jeu, j’ai aussi constaté que la perspective de l’appartement et du cabinet était trop étirée. Nous avions de la difficulté à percevoir les éléments de décors dans les pièces. J’ai donc décidé de réduire la distance des pièces tout en conservant l’illusion qu’il s’agit de grandes salles.
 
-- Pour le futur, les prochaines pièces intérieures comme celles-ci auront donc une perspective moins forte et des bordures noirs de chaque côté de l’écran.
+- Pour le futur, les prochaines pièces intérieures comme celles-ci auront donc une perspective moins forte et des bordures noires de chaque côté de l’écran.
