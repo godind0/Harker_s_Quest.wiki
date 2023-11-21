@@ -31,3 +31,19 @@ Après avoir établi une ligne du temps pour éviter les erreurs dans l'emploi d
 Dans la deuxième partie de la réunion, nous nous sommes répartis les tâches pour travailler individuellement. J'ai pris en charge le flowchart du jeu et la simplification de notre schéma. Étant un jeu basé sur les choix, j'ai adopté une approche plus libre dans le flowchart, offrant plusieurs sections où le joueur peut décider de l'ordre des actions et des objets à emporter. Ainsi, le joueur peut réellement influencer son parcours et anticiper les conséquences ultérieures dans l'aventure. Cependant, je tiens à préciser que je souhaite resserrer le parcours pour garantir le respect des textes et des notes fournies par Danny, car la représentation fidèle du cheminement de Harker selon les écrits de Bram Stoker est crucial.
 
 ![image](https://github.com/godind0/Harker_s_Quest/assets/38836507/2c0b3ebc-a3ec-493f-a4bc-585465fa181b)
+
+# 14 novembre
+
+## **Visite de Jonathan Lessard**
+
+Aujourd'hui, nous avons eu la visite de Jonathan Lessard, un ami et collègue de Danny qui s'est joint à nous pour que nous puissions lui présenter notre projet. Étant lui-même un chercheur dans le domaine du jeu vidéo et un expert des jeux d'aventure rétro comme le nôtre, sa visite a été très pertinente pour l'avancement de mon travail. Nous avons commencé par lui présenter le projet de manière générale, puis je lui ai montré le flowchart sur lequel j'avais travaillé la semaine dernière, en matinée, selon les commentaires de Danny. Suite à la présentation, il m'a donné plusieurs conseils très intéressants sur les façons d'aborder et de travailler sur un projet de ce style.
+
+**Approche Walkthrough**
+
+Principalement, il m'a conseillé que, au lieu de travailler sur un flowchart, je pourrais travailler en style walkthrough de chaque scène du jeu. Donc, lister tous les items, personnages et interactions possibles dans la scène, puis les mettre en ordre, donner le nom de l'action que le joueur peut prendre et ensuite les conséquences ou résultats de l'action. En ayant une structure de guide lors de la conception, il est beaucoup plus simple pour mes collègues de pouvoir aller dessiner et programmer les éléments de chaque scène maintenant que la structure est plus claire. Même pour moi, il est beaucoup plus simple d'ajouter ou de modifier des éléments de jeu dans cette structure que dans un flowchart.
+
+**Application Pratique des Conseils**
+
+Pour le reste de l'après-midi, j'ai donc travaillé sur les trois premières scènes avec cette nouvelle façon de travailler et j'ai pu détailler le gameplay et les puzzles de chacune d'entre elles.
+
+J'ai également retravaillé les différents types de puzzles que nous allions retrouver dans le jeu. Nous avons maintenant un puzzle de classification de documents qui va nous permettre de trouver certaines informations et donner des points au joueur. De plus, le puzzle des propriétés du bureau a été simplifié car, nécessitant beaucoup d'étapes, je ne voulais pas que le joueur passe trop de temps et soit mécontent de devoir refaire le processus trop souvent sans avancer dans le jeu.
