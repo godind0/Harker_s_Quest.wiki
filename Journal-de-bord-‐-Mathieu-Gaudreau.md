@@ -47,3 +47,13 @@ Principalement, il m'a conseillé que, au lieu de travailler sur un flowchart, j
 Pour le reste de l'après-midi, j'ai donc travaillé sur les trois premières scènes avec cette nouvelle façon de travailler et j'ai pu détailler le gameplay et les puzzles de chacune d'entre elles.
 
 J'ai également retravaillé les différents types de puzzles que nous allions retrouver dans le jeu. Nous avons maintenant un puzzle de classification de documents qui va nous permettre de trouver certaines informations et donner des points au joueur. De plus, le puzzle des propriétés du bureau a été simplifié car, nécessitant beaucoup d'étapes, je ne voulais pas que le joueur passe trop de temps et soit mécontent de devoir refaire le processus trop souvent sans avancer dans le jeu.
+
+# 21 novembre
+
+Cette semaine, la structure globale du jeu arrive à sa fin, car les *walkthroughs* de chaque environnement sont pratiquement terminés ! 
+
+J'ai principalement travaillé à compléter les interactions des différents endroits du jeu, en suivant la structure que j'avais commencé à mettre en place la semaine dernière avec les conseils de Jonathan.
+
+La plupart des environnements du jeu sont des lieux assez restreints avec peu d'interactions possibles, tels que la Law Society, le bureau de télégramme ou les gares. En revanche, des endroits tels que Carfax, le bureau de Hawkins et l'appartement sont plus importants et nécessitent une réflexion approfondie sur les actions à entreprendre. C'est principalement sur ces derniers que j'ai concentré mon énergie cette semaine afin de m'assurer que le joueur ait un chemin à suivre, en veillant à ce que tout soit lié pour créer une structure de jeu cohérente.
+
+Le seul endroit qu'il me reste à décrire est le British Museum, car c'est une pièce majeure du jeu. Je souhaite y intégrer des défis et des énigmes intéressants pour ce dernier grand lieu du jeu. J'ai trouvé quelques pistes de solutions, mais je vais y réfléchir davantage cette semaine et en discuter avec mes collègues afin de trouver quelque chose d'intéressant.
