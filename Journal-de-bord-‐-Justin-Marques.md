@@ -66,11 +66,13 @@ Une fois les assets de la gare d’Exeter terminés, je devais commencer celles 
 
 En me référant à des images historiques, j'ai terminé le design du cabby ainsi que ses animations. Il s'agit en fait d'un modèle où le cheval est rattaché en permanence par un harnais au véhicule. Ce dernier devait contenir une place assise pour passager (Harker) et une place assise pour le conducteur. Il devait y avoir une version du cabby où le cheval est en arrêt, une version (animé sur une boucle de 2 images) de marche du cheval qui tire le cabby et une version où le cheval a la patte blessée (qui sera utile plus tard dans le puzzle sur la route vers Carfax)
 
--	Cette étape était complexe. Je devais m’assurer que le système de harnais rattache le cheval au véhicule soit au minimum réaliste. J’ai du aussi trouver des stratégies pour animer un cheval qui marche.
+-	Cette étape était complexe. Je devais m’assurer que le système de harnais rattachant le cheval au véhicule soit au minimum réaliste. J’ai dû aussi trouver des stratégies pour créer une animation de base d'un cheval qui marche.
 
-Une fois le cabby terminé, j’ai progressé chronologiquement dans l’illustration du prochain environnement. Harker se fait conduire sur une route. Le décor devait donc être plus long que l’écran de jeu pour laisser un peu de temps au joueur de défiler sur la route.
+Une fois le cabby terminé, j’ai progressé chronologiquement dans l’illustration du prochain environnement. Harker se fait conduire vers Perfleet en cabby sur une route jusqu'à ce qu'il tombe au milieu de nul part, face à la maison Carfax. Le décor devait donc être plus long que l’écran de jeu pour laisser un peu de temps au joueur de défiler sur la route.
 
 -	Le décor simple est plus grisâtre et nuageux. Je voulais évoquer la météo anglaise et le fait qu’on se rapproche de Carfax.
 
--	Au loin, lorsque le cheval se blesse et s’arrête, on voit justement la maison Carfax qui se perd dans le brouillard au loin sur une colline. Je voulais qu’il s’agisse de l’unique issue pour le/la au joueur.euse, même si cette issu annonce quelque chose de lugubre. L’environnement est aussi réfléchi dans le cas où nous avons le temps d’ajouter une autre section au jeu, soit le Sanatorium. Il me suffirait d’ajouter un autre bâtiment lugubre au loin sur la colline.
+-	Au loin, lorsque le cheval se blesse et s’arrête, on voit justement Carfax qui se perd dans le brouillard au loin sur une colline. Je voulais qu’il s’agisse de l’unique issue pour le/la au joueur.euse, même si cette issu annonce quelque chose de lugubre. L’environnement est aussi réfléchi dans le cas où nous avons le temps d’ajouter une autre section au jeu, soit le Sanatorium. Il me suffirait d’ajouter un autre bâtiment lugubre au loin sur la colline.
+
+Le/la joueur.euse arrive ensuite au devant de la maison carfax. Il n'existe pas de design sur lequel se référer quand il est mention de la maison, alors je me suis inspiré de vieilles maisons de campagne anglaises. J'ai aussi réutilisé la base de quelques éléments de décors afin d'économiser du temps, tel que les murs de briques des gares ainsi que la porte du café à la gare d'Exeter.
 
