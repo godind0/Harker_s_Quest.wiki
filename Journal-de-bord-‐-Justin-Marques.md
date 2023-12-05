@@ -50,7 +50,7 @@ Avec la base de l’environnement de la gare d’Exeter de la semaine dernière,
 
 -	Le modèle du personnage de Mina a été créé à partir de l’asset de Harker assis. Elle n’aura pas besoin de bouger ce qui me simplifie la tâche.
 
-Une fois les assets de la gare d’Exeter terminés, je devais commencer ceux de Londres. En réutilisant la base de l’environnement d’Exeter, j’ai changé pour une autre palette de couleur et ajusté quelques détails, encore une fois à des fins d’économie de temps.
+Une fois les assets de la gare d’Exeter terminés, je devais commencer celles de Londres. En réutilisant la base de l’environnement d’Exeter, j’ai changé pour une autre palette de couleur et ajusté quelques détails, encore une fois à des fins d’économie de temps.
 
 -	Pour la palette de couleurs de la gare de Londres, je voulais quelque chose de plus sobre et sale. Je souhaitais que le/la joueur.euse assiste tranquillement à un changement de thème, de plus en plus lugubre.
 
