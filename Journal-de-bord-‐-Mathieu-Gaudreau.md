@@ -69,3 +69,11 @@ Ensuite, j'ai axé mes efforts sur la résolution des petits puzzles restants da
 Ainsi, dans la première partie du musée, le joueur découvrira une salle d'exposition où il pourra lire des informations sur différents objets, et dans une autre, une bibliothèque où les puzzles auront lieu.
 
 Le premier puzzle consistera en une discussion avec le Clerk pour débloquer une section de la bibliothèque. À l'intérieur, un poème sera morcelé, et le joueur devra le remettre en ordre pour le lire. Il trouvera également des livres et une carte qu'il pourra consulter pour obtenir plus d'informations.
+
+# 5 décembre
+
+Aujourd'hui marque l'avant-dernière journée de production, et c'est notre première journée de travail de 8 heures sur le projet ! Nous avons également la chance d'être tous les trois en personne au bureau avec Danny.
+
+La structure du jeu étant maintenant finalisée, la journée a été largement consacrée aux tests et à l'assurance qualité pour moi. J'ai passé la majeure partie de ma journée à discuter avec Justin et Danny de différents aspects du jeu et de la meilleure implémentation possible compte tenu du temps restant. Nous avons également examiné avec Justin certains agencements de scènes et trouvé ensemble des solutions pour ajuster le design et réduire le temps de production des ressources.
+
+J'ai également effectué des recherches approfondies sur les différents livres que Harker consulte dans le musée afin d'extraire des informations pertinentes pour le joueur. Étant donné que ces livres sont assez anciens et peu connus, il existe très peu d'informations en ligne à leur sujet. Heureusement, ces livres étaient disponibles gratuitement en ligne, ce qui m'a permis de les consulter. J'avais préalablement préparé un résumé général des livres et j'ai cherché des passages spécifiques qui représenteraient au mieux les informations générales du livre. Par exemple, pour "On the Track of the Crescent: Erratic Notes from the Piraeus to Pesth", j'ai sélectionné un passage traitant de la géographie de la Transylvanie.
