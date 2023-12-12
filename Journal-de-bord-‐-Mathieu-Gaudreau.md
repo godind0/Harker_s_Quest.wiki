@@ -57,3 +57,15 @@ J'ai principalement travaillé à compléter les interactions des différents en
 La plupart des environnements du jeu sont des lieux assez restreints avec peu d'interactions possibles, tels que la Law Society, le bureau de télégramme ou les gares. En revanche, des endroits tels que Carfax, le bureau de Hawkins et l'appartement sont plus importants et nécessitent une réflexion approfondie sur les actions à entreprendre. C'est principalement sur ces derniers que j'ai concentré mon énergie cette semaine afin de m'assurer que le joueur ait un chemin à suivre, en veillant à ce que tout soit lié pour créer une structure de jeu cohérente.
 
 Le seul endroit qu'il me reste à décrire est le British Museum, car c'est une pièce majeure du jeu. Je souhaite y intégrer des défis et des énigmes intéressants pour ce dernier grand lieu du jeu. J'ai trouvé quelques pistes de solutions, mais je vais y réfléchir davantage cette semaine et en discuter avec mes collègues afin de trouver quelque chose d'intéressant.
+
+# 28 novembre
+
+Cette semaine a marqué la dernière étape de la production pour la structure générale du jeu. Étant donné qu'il ne restait que le British Museum à structurer, j'ai principalement concentré mes efforts là-dessus.
+
+Tout d'abord, étant donné que Harker se rend au musée pour en apprendre davantage sur la Transylvanie, nous souhaitions qu'il puisse interagir avec des artefacts et des objets susceptibles de lui fournir des informations. J'ai consacré une partie de l'après-midi à rechercher sur Internet différents artefacts transylvaniens, en veillant à respecter au mieux la chronologie du jeu. J'ai opté directement pour le site du British Museum, car j'ai découvert l'existence d'une collection transylvanienne, avec certains artefacts datant des années 1800. C'était donc parfait pour notre projet !
+
+Ensuite, j'ai axé mes efforts sur la résolution des petits puzzles restants dans le musée. Pour éviter d'ajouter trop de travail de programmation à Danny, j'ai décidé de rester simple et de réutiliser des systèmes que nous avions déjà mis en place et que le joueur connaîtrait.
+
+Ainsi, dans la première partie du musée, le joueur découvrira une salle d'exposition où il pourra lire des informations sur différents objets, et dans une autre, une bibliothèque où les puzzles auront lieu.
+
+Le premier puzzle consistera en une discussion avec le Clerk pour débloquer une section de la bibliothèque. À l'intérieur, un poème sera morcelé, et le joueur devra le remettre en ordre pour le lire. Il trouvera également des livres et une carte qu'il pourra consulter pour obtenir plus d'informations.
