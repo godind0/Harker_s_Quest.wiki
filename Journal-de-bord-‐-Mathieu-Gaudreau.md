@@ -77,3 +77,27 @@ Aujourd'hui marque l'avant-dernière journée de production, et c'est notre prem
 La structure du jeu étant maintenant finalisée, la journée a été largement consacrée aux tests et à l'assurance qualité pour moi. J'ai passé la majeure partie de ma journée à discuter avec Justin et Danny de différents aspects du jeu et de la meilleure implémentation possible compte tenu du temps restant. Nous avons également examiné avec Justin certains agencements de scènes et trouvé ensemble des solutions pour ajuster le design et réduire le temps de production des ressources.
 
 J'ai également effectué des recherches approfondies sur les différents livres que Harker consulte dans le musée afin d'extraire des informations pertinentes pour le joueur. Étant donné que ces livres sont assez anciens et peu connus, il existe très peu d'informations en ligne à leur sujet. Heureusement, ces livres étaient disponibles gratuitement en ligne, ce qui m'a permis de les consulter. J'avais préalablement préparé un résumé général des livres et j'ai cherché des passages spécifiques qui représenteraient au mieux les informations générales du livre. Par exemple, pour "On the Track of the Crescent: Erratic Notes from the Piraeus to Pesth", j'ai sélectionné un passage traitant de la géographie de la Transylvanie.
+
+# **12 décembre 2023 : Journée de Clôture de Production**
+
+Aujourd'hui marque la dernière journée de production sur le projet pour Justin et moi, alors que la session d'automne arrive à sa fin. Il était donc très important de suivre le plan que nous avions établi et de nous concentrer sur la création des éléments "core" restants pour obtenir au moins un jeu complet. Ensuite, nous pourrons ajouter davantage de "polish" avec le temps restant dans la journée.
+
+## **Tests de Qualité (QA)
+
+Le design général du jeu étant pratiquement terminé, j'ai consacré beaucoup de temps à effectuer des tests de qualité avec les versions que Danny m'envoyait tout au long de la journée. À chaque réception, je passais en revue l'intégralité du jeu, testant en premier lieu les mécaniques, les puzzles et les interactions que j'avais conçus sur papier afin de vérifier leur bon fonctionnement et d'apporter d'éventuels ajustements à Danny.
+
+## **Interaction avec les Objets
+
+La deuxième chose que je faisais lors de mes tests était d'essayer d'interagir avec tous les objets de la scène pour voir s'il était possible d'obtenir une rétroaction. À mon avis, dans un jeu de style point & click et textuel, il est essentiel d'avoir au moins une réponse différente lorsque le joueur tente d'interagir avec un objet. En effectuant cette démarche, le joueur se sent plus immergé et inclus dans le jeu, car nous avons anticipé toutes les possibilités. Ainsi, je prenais des notes sur tous les objets avec lesquels j'essayais d'interagir, puis je les transmettais à Danny pour les intégrer.
+
+## **Passe Artistique
+
+Ensuite, afin d'aider Justin, je réalisais également une passe artistique et décorative en essayant d'imaginer les éléments graphiques que nous pourrions ajouter à la scène pour la rendre plus élaborée.
+
+## **Rédaction des Descriptions d'Artefacts
+
+Dans l'après-midi, j'ai rédigé plusieurs textes décrivant les artefacts que le joueur pourrait retrouver dans le musée. Après avoir effectué des recherches en ligne, j'ai condensé les informations les plus importantes sur chaque objet pour que le texte puisse s'insérer dans l'espace limité que nous avons dans le jeu.
+
+## **Contribution à l'Art
+
+Enfin, vers la fin de la journée, j'ai également apporté mon aide à Justin en dessinant quelques éléments de décors pouvant habiller presque toutes nos scènes, tels que des pots de plantes et des déchets.
