@@ -76,3 +76,18 @@ Une fois le cabby terminé, j’ai progressé chronologiquement dans l’illustr
 
 Le/la joueur.euse arrive ensuite au devant de la maison Carfax. Je me suis inspiré de vieilles maisons de campagne anglaises tout en réutilisant certaines éléments de décors afin d'économiser du temps, tels que les murs de briques des gares ainsi que la porte du café à la gare d'Exeter.
 
+# 4 Décembre 2023 : 
+
+- Environnement du devant, côté gauche et côté droit de Carfax
+- Environnement de la Law Society
+- * Réceptionniste 1
+- Environnement du Telegram Office
+- * Réceptionniste 2
+
+Aujourd’hui, j’ai complété les 3 faces de Carfax que Harker devra visiter. D’abord en terminant le devant, j’ai dupliqué celui-ci pour dessiner les côtés gauche et droit me permettant de réutiliser une majorité de ce que j’avais déjà. J’ai maintenu le ton lugubre et abandonné du décor dans les 3 faces.
+
+Ensuite, en suivant l’ordre chronologique, je devais dessiner le bureau de la Law Society. Afin de servir le puzzle, l’environnement devait comprendre un réceptionniste à son bureau. J’ai donc réutilisé le même guichet des gares et créé un personnage en m’inspirant du modèle des autres. Afin de contextualiser un peu plus le/la joueur.euse, j’ai créé une version simplifiée accrochée au mur du blason de la Law Society of England and Wales de la fin du 19e siècle.
+
+Finalement, en prenant la même structure de la pièce de la Law Society et une variante du même guichet, j’ai créé un environnement pour un bureau de télégramme. Celui-ci devait aussi inclure un personnage avec qui Harker pourra interagir. J’ai cherché des références de modèles de télégrammes utilisés à la fin du 19e siècle.
+
+Les environnements de la Law Society et du Telegram Office sont très simple, mais efficae, en fonction du design du puzzle qui ne nécessite pas beaucoup d'interactions avec l'environnement. Si jamais le temps me le permet ou si les puzzles se complexifis, je pourrais les revisiter au besoin.
