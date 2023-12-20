@@ -74,5 +74,5 @@ Une fois le cabby terminé, j’ai progressé chronologiquement dans l’illustr
 
 -	Au loin, lorsque le cheval se blesse et s’arrête, on voit justement Carfax qui se perd dans le brouillard au loin sur une colline. Je voulais qu’il s’agisse de l’unique issue pour le/la au joueur.euse, même si cette issu annonce quelque chose de lugubre. L’environnement est aussi réfléchi dans le cas où nous avons le temps d’ajouter une autre section au jeu, soit le Sanatorium. Il me suffirait d’ajouter un autre bâtiment lugubre au loin sur la colline.
 
-Le/la joueur.euse arrive ensuite au devant de la maison carfax. Il n'existe pas de design sur lequel se référer quand il est mention de la maison, alors je me suis inspiré de vieilles maisons de campagne anglaises. J'ai aussi réutilisé la base de quelques éléments de décors afin d'économiser du temps, tels que les murs de briques des gares ainsi que la porte du café à la gare d'Exeter.
+Le/la joueur.euse arrive ensuite au devant de la maison Carfax. Je me suis inspiré de vieilles maisons de campagne anglaises tout en réutilisant certaines éléments de décors afin d'économiser du temps, tels que les murs de briques des gares ainsi que la porte du café à la gare d'Exeter.
 
