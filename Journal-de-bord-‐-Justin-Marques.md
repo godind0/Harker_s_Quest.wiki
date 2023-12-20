@@ -76,7 +76,7 @@ Une fois le cabby terminé, j’ai progressé chronologiquement dans l’illustr
 
 Le/la joueur.euse arrive ensuite au devant de la maison Carfax. Je me suis inspiré de vieilles maisons de campagne anglaises tout en réutilisant certaines éléments de décors afin d'économiser du temps, tels que les murs de briques des gares ainsi que la porte du café à la gare d'Exeter.
 
-# 4 Décembre 2023 : Fin de Carfax et environnement de la Law Society et du Telegram Office
+# 5 Décembre 2023 : Fin de Carfax et environnement de la Law Society et du Telegram Office
 
 - Environnement du devant, côté gauche et côté droit de Carfax
 - Environnement de la Law Society
@@ -91,3 +91,23 @@ Ensuite, en suivant l’ordre chronologique, je devais dessiner le bureau de la 
 Finalement, en prenant la même structure de la pièce de la Law Society et une variante du même guichet, j’ai créé un environnement pour un bureau de télégramme. Celui-ci devait aussi inclure un personnage avec qui Harker pourra interagir. J’ai cherché des références de modèles de télégrammes utilisés à la fin du 19e siècle.
 
 Les environnements de la Law Society et du Telegram Office sont très simples, mais efficaces, en fonction du design du puzzle qui ne nécessite pas beaucoup d'interactions avec l'environnement. Si jamais le temps me le permet ou si les puzzles se complexifient, je pourrais les revisiter au besoin.
+
+# 12 Décembre 2023 : British Museum et ajustements divers
+
+- Environnement de la salle de collection du British Museum
+- Environnement de la salle d’archives du British Museum
+- * Clerc du musée
+- Ajout de l’asile en background de la route vers Purfleet
+- Asset d’un wagon de train
+- Modification de l’asset du ledger dans le bureau d’Hawkins & ajout de détails muraux
+
+Je suis maintenant rendu au dernier environnement visité par Harker : le British Museum. Le puzzle devait contenir une pièce pour présenter une collection sur la Transylvanie et une autre pour archiver des documents et livres historiques dans des bibliothèques. Avant de commencer à dessiner, je voulais faire mes recherches pour voir à quoi ressemblait le musée dans ces années. Avec l’aide de Mathieu, j’ai recréé les artéfacts qu’il avait sélectionnés pour les exposer dans la pièce de la collection.
+
+Les deux pièces sont reliées par un cadre de porte. Je voulais guider le/la joueur.euse pour mieux le/la situer dans l’environnement. J’ai donc ajouté le nom de la salle au-dessus du cadre de porte pour indiquer ce qu’il y a de l’autre côté.
+
+Maintenant que j’avais terminé tous les environnements du jeu, je voulais revenir dans le temps sur des assets pour modifier/ajouter et ainsi rendre le jeu plus complet (malgré le temps très limité) 
+
+* J’ai créé un asset de wagon de train pour ajouter dans les gares d’Exeter et Londres lorsqu’arrivait l’heure d’embarquement du train que Harker doit prendre afin de plus clairement informer le/la joueur.euse que son train est arrivé.
+* Lorsque le cheval se blesse sur la route vers Purfleet, j’ai ajouté une petite route menant au Sanatorium sur la colline en background. Il nous fallait une excuse pour que le conducteur de caddy aille trouver des bandages pour son cheval.  L’ajout de l’asile fait aussi un petit clin d’œil à l’endroit dans le texte de Dracula.
+* J’ai retouché l’asset du ledger que Danny avait originalement dessiné dans le bureau de Hawkins parce que son affordance n’était pas évidente. Je l’ai donc redessiné pour mieux comprendre qu’il s’agit d’un ledger. Tant qu’à être dans le bureau, j’ai passé les quelques dernières minutes de ma journée à dessiner un papier peint plus intéressant pour mieux habiller les murs.
+
