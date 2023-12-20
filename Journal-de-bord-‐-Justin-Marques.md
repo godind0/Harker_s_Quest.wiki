@@ -76,7 +76,7 @@ Une fois le cabby terminé, j’ai progressé chronologiquement dans l’illustr
 
 Le/la joueur.euse arrive ensuite au devant de la maison Carfax. Je me suis inspiré de vieilles maisons de campagne anglaises tout en réutilisant certaines éléments de décors afin d'économiser du temps, tels que les murs de briques des gares ainsi que la porte du café à la gare d'Exeter.
 
-# 4 Décembre 2023 : 
+# 4 Décembre 2023 : Fin de Carfax et environnement de la Law Society et du Telegram Office
 
 - Environnement du devant, côté gauche et côté droit de Carfax
 - Environnement de la Law Society
