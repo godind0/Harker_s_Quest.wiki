@@ -90,4 +90,4 @@ Ensuite, en suivant l’ordre chronologique, je devais dessiner le bureau de la 
 
 Finalement, en prenant la même structure de la pièce de la Law Society et une variante du même guichet, j’ai créé un environnement pour un bureau de télégramme. Celui-ci devait aussi inclure un personnage avec qui Harker pourra interagir. J’ai cherché des références de modèles de télégrammes utilisés à la fin du 19e siècle.
 
-Les environnements de la Law Society et du Telegram Office sont très simple, mais efficae, en fonction du design du puzzle qui ne nécessite pas beaucoup d'interactions avec l'environnement. Si jamais le temps me le permet ou si les puzzles se complexifis, je pourrais les revisiter au besoin.
+Les environnements de la Law Society et du Telegram Office sont très simples, mais efficaces, en fonction du design du puzzle qui ne nécessite pas beaucoup d'interactions avec l'environnement. Si jamais le temps me le permet ou si les puzzles se complexifient, je pourrais les revisiter au besoin.
