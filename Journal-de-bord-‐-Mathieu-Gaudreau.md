@@ -60,6 +60,8 @@ La plupart des environnements du jeu sont des lieux assez restreints avec peu d'
 
 Le seul endroit qu'il me reste à décrire est le British Museum, car c'est une pièce majeure du jeu. Je souhaite y intégrer des défis et des énigmes intéressants pour ce dernier grand lieu du jeu. J'ai trouvé quelques pistes de solutions, mais je vais y réfléchir davantage cette semaine et en discuter avec mes collègues afin de trouver quelque chose d'intéressant.
 
+![Harker's Quest - Frame 1](https://github.com/godind0/Harker_s_Quest/assets/38836507/8897be4c-0675-408f-bb47-6d0cd4f2dfb7)
+
 # 28 novembre : Finalisation de la Structure 
 
 Cette semaine a marqué la dernière phase de la production pour la structure générale du jeu. Avec seulement le British Museum à structurer, mes efforts ont été principalement concentrés sur cette étape cruciale.
