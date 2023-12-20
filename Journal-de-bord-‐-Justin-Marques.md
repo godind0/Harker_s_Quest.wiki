@@ -111,3 +111,7 @@ Maintenant que j’avais terminé tous les environnements du jeu, je voulais rev
 * Lorsque le cheval se blesse sur la route vers Purfleet, j’ai ajouté une petite route menant au Sanatorium sur la colline en background. Il nous fallait une excuse pour que le conducteur de caddy aille trouver des bandages pour son cheval.  L’ajout de l’asile fait aussi un petit clin d’œil à l’endroit dans le texte de Dracula.
 * J’ai retouché l’asset du ledger que Danny avait originalement dessiné dans le bureau de Hawkins parce que son affordance n’était pas évidente. Je l’ai donc redessiné pour mieux comprendre qu’il s’agit d’un ledger. Tant qu’à être dans le bureau, j’ai passé les quelques dernières minutes de ma journée à dessiner un papier peint plus intéressant pour mieux habiller les murs.
 
+# 19 Décembre 2023 : Ajustements de Carfax selon la description du livre
+
+En revisitant les notes sur le livre, il y avait un passage qui décrit un peu plus en détail la maison Carfax, soit un haut muret de pierre entourant le domaine ainsi qu'une partie de la maison semblable à une tour de donjon médiéval. J'ai donc ajouté un muret entourant la maison visible au loin dans l'environnement de la route vers Purfleet et j'ai modifié une partie de la maison pour y attacher une tour.
+
