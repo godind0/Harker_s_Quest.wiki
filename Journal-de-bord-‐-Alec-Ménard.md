@@ -74,50 +74,52 @@ Le système de verbe et de _hints_ existe déjà, mais je ne les trouve pas trè
 ### Version 3
  
 Pour la version 3, je voulais développer un concept un petit peu plus « fidèle » au jeu, en utilisant les mécaniques telles qu'elles existent actuellement. Dans cette version, la liste de verbe reste à la même place (dans le menu du jeu). La différence est que, si le joueur clique sur un verbe, la boîte de commande s'ouvre et le verbe s'y ajoute. Ensuite, dans cette version, le joueur peut utiliser la touche F4 du clavier pour stocker un objet dans sa mémoire vive. Lorsque la boîte de commande est ouverte, le joueur peut à nouveau appuyer sur la touche F4 pour coller le contenu de sa mémoire active à la boîte de commande. 
- 
+
 Finalement, pour faire un petit rappel, le 'parse command' est une option bonus. Elle n'est pas activée par défaut. Elle existe pour les joueurs qui veulent ajuster l'expérience de jeu selon leurs préférences. De cette façon, l'expérience initiale reste celle du _Text-Based Adventure Game_ classique.  
  
+## Conclusion
+
 À la fin de la séance, Dann et moi avons fait un retour rapide sur ce que nous avons fait. Je lui ai présenté mes maquettes d'interface du 'parse command' et il m'a dit qu'il préférait la version 2, avec les menus plus étroits. C'est sur cette version que nous continuerons à travailler à la prochaine séance, à moins d'un changement de dernière minute. À voir.
 
 # Séance 3 - vendredi 15 mars 2024
   
-Donc, aujourd'hui, j'étais chargé de travailler sur le système d'objectif / To-Do list / diary du jeu. L'un des problèmes que j'ai remarqué lors de mon premier playthrough, c'était que le jeu ne garde pas automatiquement la progression du joueur. La mécanique de Note permet au joueur de noter les éléments importants, mais ces notes ne sont pas organisées de manières cohérentes et il devient facile de si perdre. Aussi, avant de quitter Exerter, Mr. Hawkins donne énormément d'indications importantes au joueur, informations qui doivent être suivies à la lettre, sans quoi, le joueur risque de perdre la partie. Ceci dit, lorsque le joueur Note ces informations, la note n'est vraiment pas assez exhaustive. C'est suite à la difficulté que j'ai eu à me rappeler de tout ce dont j'avais besoin de faire dans mon premier playthrough (avec la précieuse aide de Dan), que j'ai proposé de désigner un système d'objectif plus clair. C'est donc ce sur quoi je me suis lancé. 
+Donc, aujourd'hui, j'étais chargé de travailler sur le système d'objectif / To-Do list / diary du jeu. L'un des problèmes que j'ai remarqué lors de mon premier playthrough, c'était que le jeu ne garde pas automatiquement la progression du joueur. La mécanique de Note permet au joueur de noter les éléments importants, mais ces notes ne sont pas organisées de manières cohérentes et il devient facile de si perdre. Aussi, avant de quitter Exerter, Mr. Hawkins donne énormément d'indications importantes au joueur, informations qui doivent être suivies à la lettre, sans quoi, le joueur risque de perdre la partie. Ceci dit, lorsque le joueur Note ces informations, la note n'est vraiment pas assez exhaustive. C'est suite à la difficulté que j'ai eu à me rappeler de tout ce dont j'avais besoin de faire dans mon premier playthrough (avec la précieuse aide de Dann), que j'ai proposé de désigner un système d'objectif plus clair. C'est donc ce sur quoi je me suis lancé. 
  
 ## Dur réveil
  
 Alors, ce matin, j'avais un peu les deux yeux dans le même trou. En m'assoyant devant mon ticket « Désigner le système d'objectif », je ne savais pas vraiment par où commencer. Donc, la première chose que j'ai faite, c'est vraiment partir de la base. J'ai ouvert mon Miro et j'ai commencé à me prendre des notes rapides sur les intentions de design du système: 
  
-•	Liste
-•	Diégétique
-•	Suivre la progression
-•	Keep it short
-•	Qui? Quoi? Quand?
-•	Qui? Verbe / Action. Sujet. Heure
+* Liste
+* Diégétique
+* Suivre la progression
+* Keep it short
+* Qui? Quoi? Quand?
+* Qui? Verbe / Action. Sujet. Heure
  
-Je me suis ensuite tourné vers les deux livres principaux du jeu, le 'Notebook' et le 'Diary'. En discutant avec Dan, on s'était dit qu'on voulait que les objectifs soient diégétiques, inspiré de la façon dont Dracula est raconté (à travers les entrées journalistiques de Jonathan Harker). Avec du recul, ça m'a définitivement porté à confusion. J'ai commencé à me questionner sur comment on pouvait transformer le 'Diary' en espèce de liste d'objectif qui se mettrait à jour automatiquement. J'ai fait des maquettes de UI montrant les deux livres présents en bas de l'écran. Je me suis même demandé comment on pouvait les différencier sans utiliser simplement la couleur, par souci d'accessibilité. J'étais rendu assez loin dans la réflexion visuel, mais je ne m'étais même pas penché sur « Est-ce que mon idée fonctionne? » 
+Je me suis ensuite tourné vers les deux livres principaux du jeu, le 'Notebook' et le 'Diary'. En discutant avec Dann, on s'était dit qu'on voulait que les objectifs soient diégétiques, inspiré de la façon dont Dracula est raconté (à travers les entrées journalistiques de Jonathan Harker). Avec du recul, ça m'a définitivement porté à confusion. J'ai commencé à me questionner sur comment on pouvait transformer le 'Diary' en espèce de liste d'objectif qui se mettrait à jour automatiquement. J'ai fait des maquettes de UI montrant les deux livres présents en bas de l'écran. Je me suis même demandé comment on pouvait les différencier sans utiliser simplement la couleur, par souci d'accessibilité. J'étais rendu assez loin dans la réflexion visuel, mais je ne m'étais même pas penché sur « Est-ce que mon idée fonctionne? » 
  
 Entre deux ALT-TAB de Photoshop, j'ai eu une fraction de seconde de awarness et je me suis dit (je l'ai même noté au Miro) « Est-ce que ça ne porte pas à confusion d'avoir un Notebook et un Diary, mais de noter mes objectifs dans le Diary? Rendu là, à quoi sert le Notebook? » C'est là que j'ai réalisé que j'avais complètement perdu de vu mon objectif. J'ai assumé que mon idée fonctionnait sans trop me poser de question et j'ai complètement tunnel vision. Mais bon, ce sont des choses qui arrivent. 
  
 ## Une heure dans le vide
  
-Après avoir réalisé que je travaillais dans le vide depuis une heure, j'ai partagé l'état des choses avec Dan. J'épargne la discussion, mais en parlant, on a commencé à se demander si on n’était pas en train de désigner un immense système juste parce j'avais eu de la misère à me souvenir des indications à un seul moment dans le jeu. C'était une question totalement valide et à laquelle je ne m'étais pas vraiment arrête: « est-ce qu'on a vraiment besoin d'un système d'objectifs? Et si oui, pourquoi? » Suite à notre discussion, j'ai décidé de me replonger dans le jeu pour identifier les moments où je sentais que je manquais d'indication ou d'orientation. 
+Après avoir réalisé que je travaillais dans le vide depuis une heure, j'ai partagé l'état des choses avec Dann. J'épargne la discussion, mais en parlant, on a commencé à se demander si on n’était pas en train de désigner un immense système juste parce j'avais eu de la misère à me souvenir des indications à un seul moment dans le jeu. C'était une question totalement valide et à laquelle je ne m'étais pas vraiment arrête: « est-ce qu'on a vraiment besoin d'un système d'objectifs? Et si oui, pourquoi? » Suite à notre discussion, j'ai décidé de me replonger dans le jeu pour identifier les moments où je sentais que je manquais d'indication ou d'orientation. 
  
 ## Playthrough 2. Mécanique Note et fréquence d'utilisation
  
-Ce nouveau playthrough m'a vraiment aidé à comprendre la façon dont les notes et les objectifs devraient fonctionner. La proposition sur laquelle je travaillais jusqu'à maintenant rendait la mécanique de Note totalement obsolète, ce qui dénaturait le core du jeu. Le système tel qu'il est présentement fonctionne relativement bien. Son seul défaut, c'est qu'il n'est pas intuitif à naviguer et que les notes ne sont pas assez exhaustives. Aussi, outre le moment où Mr. Hawkins nous donne une liste d'épicerie d'objectif, le reste des choses que le joueur a à faire sont assez faciles à gérer. L'intuition de Dan était donc correcte, désigner un système d'objectif from the ground up, ça aurait définitivement été overkill. J'ai joué au jeu jusqu'à la fin de la séance, en note mes impressions ainsi que toutes les idées qui me passaient par la tête pour ajuster le système de note et la jouabilité en général. 
+Ce nouveau playthrough m'a vraiment aidé à comprendre la façon dont les notes et les objectifs devraient fonctionner. La proposition sur laquelle je travaillais jusqu'à maintenant rendait la mécanique de Note totalement obsolète, ce qui dénaturait le core du jeu. Le système tel qu'il est présentement fonctionne relativement bien. Son seul défaut, c'est qu'il n'est pas intuitif à naviguer et que les notes ne sont pas assez exhaustives. Aussi, outre le moment où Mr. Hawkins nous donne une liste d'épicerie d'objectif, le reste des choses que le joueur a à faire sont assez faciles à gérer. L'intuition de Dann était donc correcte, désigner un système d'objectif from the ground up, ça aurait définitivement été overkill. J'ai joué au jeu jusqu'à la fin de la séance, en note mes impressions ainsi que toutes les idées qui me passaient par la tête pour ajuster le système de note et la jouabilité en général. 
  
 ## Nouvelles propositions
  
-Une vingtaine de minutes avant la fin de notre séance de travail, Dan et moi avons fait un retour sur ce sur quoi nous avions travaillé. C'est là que je lui ai partagé mes nouvelles impressions sur le système d'objectifs, confirmé ses intuitions et présenté quelques pistes de solutions, que voici:
+Une vingtaine de minutes avant la fin de notre séance de travail, Dann et moi avons fait un retour sur ce sur quoi nous avions travaillé. C'est là que je lui ai partagé mes nouvelles impressions sur le système d'objectifs, confirmé ses intuitions et présenté quelques pistes de solutions, que voici:
  
 ### Tutoriel
  
 Premièrement, le Text-Based Adventure c'est un genre de jeu assez niche et qui, selon-moi, est un peu victime de lui-même. En effet, de nos jours, les expériences de jeu sont généralement très claires. On dit au joueur quoi faire, où, quand et presque comment. Le Text-Based Adventure c'est tout l'inverse, et c'est totalement correct! C'est le genre qui le demande et la raison pour laquelle on y joue. Ceci dit, ce n'est pas du tout intuitif pour des joueurs qui n'auraient jamais joué, ou très peu, à ce genre de jeu (aka moi à la séance 1). Donc, l'une de mes premières propositions est d'ajouter quelques éléments de tutoriel au flat de Harker pour familiariser les joueurs avec la façon dont ce genre de jeu fonctionne. Ce serait des éléments très simples et qui iraient dans l'esprit de l'histoire et du jeu. J'ai proposé de:
  
-•	Inverser le notebook et le livre de procédure de place. Mettre le notebook dans le flat et le livre de procédure à l’office.
-•	Le notebook pourrait agir comme sorte de tutoriel. Ex.: Quand le joueur le prend, il y a déjà une note qui lit: "Bring legal papers to the office". 
-•	Quand Harker prend les notes dans son secretary, il se dit à voix haute "I should remember to classify and sign those before I hand them in." La note update pour "Classify and sign the contracts" dans son notebook.
-•	Si le joueur quitte sans se raser, Harker pourrait dire "I almost forgot to shave, I've got to be more observant" pour indiquer au joueur que l'environnement « raconte » ce qu'il y a à faire. 
+* Inverser le notebook et le livre de procédure de place. Mettre le notebook dans le flat et le livre de procédure à l’office.
+* Le notebook pourrait agir comme sorte de tutoriel. Ex.: Quand le joueur le prend, il y a déjà une note qui lit: "Bring legal papers to the office". 
+* Quand Harker prend les notes dans son secretary, il se dit à voix haute "I should remember to classify and sign those before I hand them in." La note update pour "Classify and sign the contracts" dans son notebook.
+* Si le joueur quitte sans se raser, Harker pourrait dire "I almost forgot to shave, I've got to be more observant" pour indiquer au joueur que l'environnement « raconte » ce qu'il y a à faire. 
  
 L'idée, c'est de trouver des façons élégantes de faire en sorte que le joueur se dise  « Ah, OK. C'est comme ça que ça fonctionne! »
  
@@ -125,13 +127,15 @@ L'idée, c'est de trouver des façons élégantes de faire en sorte que le joueu
  
 Ensuite, comme je viens de mentionner, je pense que le système de note fonctionne bien, mais qu'il n'est pas intuitif. Il permet de noter les informations importantes, certes, mais ne permet pas au joueur de garder une liste d'objectifs clairs ou de garder des traces de sa progression. Afin d'ajuster le système de note pour le faire évoluer vers un système plus clair, j'ai proposé de :  
  
-•	Ajuster le système de notes pour que les notes qui sont connectées s'ajoutent les unes aux autres. Ex. Dans la minigame pour trouver les sellers, le joueur note " [B] Greene : They want a property in Exerter'S West sector, aged between 5 and 25 years old." Lorsqu'il note les sellers du Western Exerter, cette nouvelle note devrait s'ajouter à l'ancienne. Ex. [B] Greene : They want a property in Exerter'S West sector, aged between 5 and 25 years old. The sellers in Western Exerter are Bernal, Drake, Norman.
-•	Hawkins donne beaucoup d'indications très importantes au joueur. Après ses indications Hawkins devrait dire "You should note that" ou Harker devrait dire "I should note that". 
-•	Si le joueur vient pour partir avant d'avoir noté, Harker devrait dire "Do I really want to leave without taking note of Harkin's instructions?"
-•	Ce que Harker se dit à voix haute, ça devrait être noté automatiquement (Ex.: oh, I should remember so doing these contracts. I have a meeting with Mina at 11). Le joueur ne devrait pas pouvoir oublier quelque chose que le personnage qu'il joue sait. Cependant, tout ce qui est dit à Harker devrait être noté (Ex. Mina qui lui dit quoi mettre dans son trunk. Les indications de Mr. Hawkins pour les photos, l'itinéraire, etc.).
-•	Il faudrait que les notes comprennent une section Completed où les notes complétées (objectifs atteints) sont automatiquement envoyées. Ex. Lorsque le joueur met tout ce qu'il a à mettre dans sa valise, la note devrait être envoyée à la section completed et la dernière phrase devrait lire "I packed everything that I need for my trip."
+* Ajuster le système de notes pour que les notes qui sont connectées s'ajoutent les unes aux autres. Ex. Dans la minigame pour trouver les sellers, le joueur note " [B] Greene : They want a property in Exerter'S West sector, aged between 5 and 25 years old." Lorsqu'il note les sellers du Western Exerter, cette nouvelle note devrait s'ajouter à l'ancienne. Ex. [B] Greene : They want a property in Exerter'S West sector, aged between 5 and 25 years old. The sellers in Western Exerter are Bernal, Drake, Norman.
+* Hawkins donne beaucoup d'indications très importantes au joueur. Après ses indications Hawkins devrait dire "You should note that" ou Harker devrait dire "I should note that". 
+* Si le joueur vient pour partir avant d'avoir noté, Harker devrait dire "Do I really want to leave without taking note of Harkin's instructions?"
+* Ce que Harker se dit à voix haute, ça devrait être noté automatiquement (Ex.: oh, I should remember so doing these contracts. I have a meeting with Mina at 11). Le joueur ne devrait pas pouvoir oublier quelque chose que le personnage qu'il joue sait. Cependant, tout ce qui est dit à Harker devrait être noté (Ex. Mina qui lui dit quoi mettre dans son trunk. Les indications de Mr. Hawkins pour les photos, l'itinéraire, etc.).
+* Il faudrait que les notes comprennent une section Completed où les notes complétées (objectifs atteints) sont automatiquement envoyées. Ex. Lorsque le joueur met tout ce qu'il a à mettre dans sa valise, la note devrait être envoyée à la section completed et la dernière phrase devrait lire "I packed everything that I need for my trip."
  
-Dan semble avoir trouvé que c'était de bonnes idées. Évidemment, elles vont demander d'être raffinées. Ceci dit, je suis bien content d'avoir réussi à rectifier le tir dans mon design. Ne sachant pas trop quoi faire en début de séance, je pense que je me suis accroché à la première idée qui me semblait avoir du sens. Je suis content d'avoir eu la seconde de recule qui m'a permis de questionner mon travail, de le partager avec Dan et de me réaligner pour finalement proposer quelque chose qui, en ce moment, me semble faire beaucoup plus de sens que ma proposition initiale. Les seules victimes sont mes maquettes Photoshop, mais elles vont s'en remettre.   
+## Conclusion
+
+Dann semble avoir trouvé que c'était de bonnes idées. Évidemment, elles vont demander d'être raffinées. Ceci dit, je suis bien content d'avoir réussi à rectifier le tir dans mon design. Ne sachant pas trop quoi faire en début de séance, je pense que je me suis accroché à la première idée qui me semblait avoir du sens. Je suis content d'avoir eu la seconde de recule qui m'a permis de questionner mon travail, de le partager avec Dann et de me réaligner pour finalement proposer quelque chose qui, en ce moment, me semble faire beaucoup plus de sens que ma proposition initiale. Les seules victimes sont mes maquettes Photoshop, mais elles vont s'en remettre.   
 
  
 
