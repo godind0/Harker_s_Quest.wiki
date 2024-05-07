@@ -135,7 +135,159 @@ Ensuite, comme je viens de mentionner, je pense que le système de note fonction
  
 ## Conclusion
 
-Dann semble avoir trouvé que c'était de bonnes idées. Évidemment, elles vont demander d'être raffinées. Ceci dit, je suis bien content d'avoir réussi à rectifier le tir dans mon design. Ne sachant pas trop quoi faire en début de séance, je pense que je me suis accroché à la première idée qui me semblait avoir du sens. Je suis content d'avoir eu la seconde de recule qui m'a permis de questionner mon travail, de le partager avec Dann et de me réaligner pour finalement proposer quelque chose qui, en ce moment, me semble faire beaucoup plus de sens que ma proposition initiale. Les seules victimes sont mes maquettes Photoshop, mais elles vont s'en remettre.   
+Dann semble avoir trouvé que c'était de bonnes idées. Évidemment, elles vont demander d'être raffinées. Ceci dit, je suis bien content d'avoir réussi à rectifier le tir dans mon design. Ne sachant pas trop quoi faire en début de séance, je pense que je me suis accroché à la première idée qui me semblait avoir du sens. Je suis content d'avoir eu la seconde de recule qui m'a permis de questionner mon travail, de le partager avec Dann et de me réaligner pour finalement proposer quelque chose qui, en ce moment, me semble faire beaucoup plus de sens que ma proposition initiale. Les seules victimes sont mes maquettes Photoshop, mais elles vont s'en remettre. 
+
+# Séance 4 - vendredi 22 mars 2024
+ 
+Nous avons commencé la séance un peu plus tard ce matin. Dann devait régler des choses de son côté. Je savais que j'allais travailler sur des flowcharts aujourd'hui. Ça faisait longtemps que je n'en avais pas fait, donc je me suis rafraîchi la mémoire en googlant des flowcharts de différentes choses (jeux, work flow, etc.). Je m'apprêtais à commencer la flowchart des interactions, qui me permettrait ensuite de travailler sur la rétroaction sonore, quand Dann est arrivé.
+ 
+## Retour sur la dernière séance et gestion des objectifs
+ 
+La première chose que nous avons faite, c'est un retour rapide sur la dernière séance. Je voulais principalement savoir ce dont Dann avait besoin pour commencer à ajuster le système de notes en fonction de ce sur quoi nous nous étions entendus la dernière fois. Il m'a dit que ce qui serait le plus utile pour faciliter l'implémentation, ce serait un flowchart qui démontre bien comment le jeu devrait gérer les objectifs. Mon petit échauffement de matinée s'est avéré plus pertinent que prévu. Je me suis donc mis au travail. 
+ 
+## Flowchart des objectifs
+ 
+J'ai commencé par des itérations papier pour pouvoir griffonner facilement et rapidement. Ça m'a pris quelques essaies, mais j'ai fini par arriver à une flowchart qui représentait bien la boucle de décisions d'un joueur, la façon dont les objectifs (les notes) devraient être ajustés en fonction des décisions et le tout construit sur une logique programmable. J'ai ensuite reproduit ma flowchart papier dans le board Miro. J'ai rapidement réalisé qu'il manquait le système qui permettait de reconnaître une tâche comme étant 'complétée'. J'ai essayé de les ajouter à ma chart initiale pendant quelques minutes, mais sans succès. Au lieu de me casser la tête à essayer de recommencer ma charte, j'en ai simplement fait une autre, tout aussi efficace. Ça m'a sauvé beaucoup de temps. 
+ 
+### Les flowcharts
+
+INSERT IMAGES
+ 
+J'ai présenté les charts à Dann et il trouvait que ç’avait beaucoup de sens. Le seul problème, c'est que mes chartes ne comprenaient pas la possibilité qu'un joueur manque la première note (parent note) d'une liste de note. La question était donc : si je n'ai pas la parent note, où est-ce que j'ajoute les notes subséquentes? Ceci dit, nous avons rapidement réalisé que la seule note où cela pouvait vraiment devenir problématique c'était la liste de Hawkin's. Pour cette partie de l'histoire, nous en avons conclu que si le joueur ne la prenait pas en note, Harker l'en avertirait avant de quitter le Office. Si après s'être fait avertir le joueur ne note toujours pas la liste, Dann et moi avons assumé que a deviendrait son problème. Il n'aura pas l'opportunité de reprendre cette note, mais il en existe d'autres en sein du jeu qui peuvent quand même aider à retrouver partiellement son chemin. 
+ 
+## Recensement des objectifs et les notes qui en découlent
+ 
+Suite à cette discussion, Dann m'a dit qu'il serait en mesure d'ajuster le système de note, mais qu'il aurait besoin des informations des objectifs pour entrer dans le système. Il m'a donc taché d'identifier les différents objectifs du jeu (les questlines) et de rédiger la façon dont les notes devraient être rédigées lorsque le joueur note les différentes étapes. Pour ce faire, j'ai rejoué au jeu en commençant à noter les objectifs et la façon dont ils devraient être notés par Harker au fil de l'histoire. 
+ 
+## Fin de la séance
+ 
+Nous avons du mettre fin à la séance un peu plus tôt que prévu parce que Dann avait des obligations. De mon côté, j'ai utilisé les vingt minutes restantes pour compléter la section du jeu où j'étais rendu. 
+ 
+## Conclusion
+ 
+Suite à la séance d'aujourd'hui, je réalise que ma nouvelle tache risque d'être assez chronophage. Cela étant dit, je crois que ces nouvelles fonctionnalités vont grandement améliorer l'expérience du jeu, ce qui est la raison principale de ma participation à ce projet. J'imagine que la prochaine semaine sera entièrement consacrée à l'identification des divers objectifs et à la rédaction des notes qui y sont associées. 
+
+# Séance 5 - vendredi 5 avril 2024
+ 
+Ce matin, Dann et moi avons commencé la séance en discutant des quelques idées qu'il avait eues et qu'il souhaite ajouter au jeu dans les mois à venir. Il était question d'ajouter l'hôtel (le Hummums) ainsi que quelques quêtes pour boucler l'intrigue du jeu. Après cette rapide discussion, j'ai continué ce sur quoi je travaillais à la dernière séance, la gestion des objectifs et des notes. 
+ 
+## From objectives to questlines
+ 
+Donc, à la dernière séance, j'avais réfléchi à une façon de rendre les objectifs du jeu plus clair, en modifiant la façon dont les notes allaient être ajoutées au notebook. Ayant déjà réfléchi sur le système, je devais maintenant identifier et cartographier les différents objectifs du jeu pour que Dan puisse ajouter le contenu au système de quête. J'ai commencé par me faire un Google Sheet avec la liste des objectifs que je connaissais (inspirée d'une liste fournie par Dann). J'ai aussi pris la décision d'utiliser officiellement le mot quête au lieu d'objectif, simplement parce que je trouve le tout moins mélangeant. Donc, dans mon tableau, chaque quête a un nom, une action qui la débute, ainsi que la note initiale qui s'inscrit au notebook lorsqu'elle est entamée. Ensuite, j'indique quelles actions doivent être portées par le joueur pour la faire progresser ainsi que la mise à jour de la note suite à l'action. Ma séance d'aujourd'hui s'est donc principalement résumée à jouer au jeu pour remplir le tableau des quêtes. 
+ 
+Après quelques heures de travail, j'ai présenté ce que j'avais de fait à Dann. Il a trouvé que le tableau était une excellente idée, mais que dans son état actuel, il serait peut-être compliqué d'intégrer ces informations au système de quête. Afin de lui faciliter la tâche, nous avons  discuté de la façon dont les quêtes allaient être intégrées au système et avons développé un protocole très simple. Nous avons ajouté les colones "Quest Number" et "Part Number" au tableau. Maintenant, chaque quête à son numéro (qui indique sa position dans le jeu) et chacune d'entre elles est décortiquée en partie. Puisque les quêtes progressent et les notes se mettent à jour en fonction des actions du jour, il est maintenant  plus facile de comprendre quelle action mène à quelle quest state. Ainsi, le moment venu, l'intégration au jeu devrait se faire avec aisance. 
+ 
+## Quelques notes supplémentaires
+ 
+Puisque ma séance s'est principalement résumée à jouer au jeu et remplir le tableau, j'ajoute ici quelques commentaires supplémentaires.
+ 
+J'ai eu la chance de jouer sur la dernière version du jeu. Au cours de la séance, j'ai noté les bogues que j'ai rencontrés et je les ai partagés avec Dann. Somme toute, les fonctionnalités que Dann a ajoutées fonctionnent bien et selon moi, aident beaucoup à clarifier le jeu.   
+ 
+Au début de la séance, Dann m'a demandé mon avis sur la façon dont les notes devraient être organisées. Ça peut sembler comme quelque chose de banal, mais dans le contexte du jeu, il y a quelques éléments à prendre en compte. Premièrement, pour la clarté du jeu, je pense que les notes devraient être en ordre chronologique. Ensuite, si on suit une logique diégétique, quand on prend des notes dans un carnet, on les écrit de haut en bas de la page / de la feuille. Nous avons décidé de faire en sorte que, lorsqu'on ouvre le notebook, la note sélectionnée est la dernière note entrée au journal, soit la celle du bas. Cette décision. Je suis encore un peu à cheval sur cette décision parce que c'est un peu hors du commun pour un jeu de faire cela. Nous avons eu cette idée pour éviter que les joueurs aient à défiler toute la liste de notes à chaque fois qu'ils voulaient consulter la dernière entrée. Je pense que c'est une décision qui va devoir passer le test des utilisateurs et du gamefeel. Finalement, nous avons aussi décidé d'ajouter un point d'exclamation (!) dans le titre de nouvelles notes ou des notes qui ont été mises à jour, pour indiquer au joueur que ces notes sont nouvelles ou contiennent des nouveautés. 
+ 
+## Conclusion
+ 
+Un journal réflectif un peu plus court cette semaine. Il n'y a pas eu beaucoup de design ou de discussion aujourd'hui. C'était plus du travail « de moine ». 
+
+# Séance 6 - vendredi 12 avril 2024
+ 
+Lors de la séance d'aujourd'hui, j'ai continué à travailler sur ce que j'avais entamé la semaine passée, soit remplir le google sheet des quêtes. 
+ 
+## Gameplay and writing
+ 
+Ce journal réflectif s'annonce assez court. En effet, la séance d'aujourd'hui était très monotone. J'ai consacré la majorité de la séance à jouer au jeu et à décortiquer les différents objectifs qui sont présentés au joueur afin de les transformer en quêtes. Cela étant dit, deux éléments ont tout de même suscité une forme certaine réflexion de ma part.
+ 
+Je vais appeler ce premier élément les « IF cases » des quêtes. Donc, en jouant au jeu, j'ai réalisé que certaines quêtes présentaient la possibilité d'être progressé de différentes façons. Par exemple, pour envoyer un télégramme à Wintringham, le joueur doit se rappeler son nom. Il peut soit le noter à partir du panneau se trouvant devant la propriété, soit faire une courte quête pour le cocher qui lui rappellera le nom. Cette situation permettrait de modifier le texte de la quête en fonction de comment le joueur se rappelle du nom (note ou quête du cocher). En discutant avec Dann, on en est rapidement venu à la conclusion que ça demandait énormément de travail pour une simple ligne de flavor text dans la quête. On a donc décidé de ne pas faire de « IF case » pour les quêtes. S'il y a plus d'une façon de progresser une même quête, le texte des quêtes restera le même dans tous les cas. 
+ 
+Le deuxième élément ayant suscité mon attention est que, à quelques reprises dans le jeu, Harker dit des choses à voix hautes. Logiquement, je me suis dit que si Harker le dit, c'est que lui s'en souvient, et je ne crois pas que le joueur devrait pouvoir avoir la possibilité d'oublier quelque chose que le personnage qu'il incarne se souvient. Donc, je pense que ces indications devraient être ajoutées aux notes ou aux quêtes automatiquement. C'est une piste de réflexion que je poursuivrai à la prochaine séance.
+ 
+## Conclusion
+ 
+Une autre entrée de journal assez courte. Ce genre de travail est assez répétitif et n'évoque pas autant de réflexion et de remise en question que les phases plus idéatrices. Sinon, les quelques « problèmes » (ce ne sont pas réellement des problèmes) qui évoquent une forme de questionnement ou de réflexion se redoutent tellement rapidement qu'ils ne marquent pas forcément. 
+
+# Séance 7 - vendredi 19 avril 2024
+ 
+La rencontre d'aujourd'hui a commencé très rapidement suite à une question de ma part concernant le tableau des quêtes que j'avais (presque) terminé de remplir à la dernière séance. 
+ 
+## Le système de quête. Comment ça fonctionne déjà? 
+ 
+Donc, avant de commencer à travailler sur mon merveilleux tableau, Dann a pris le temps de me réexpliquer le fonctionnement du système de quête. Sans entrer dans trop de détail (et risquer de me perdre dans mes explications), chaque quête prend la forme d'une note. Chaque note est divisée en bloc de texte numéroté en commençant par ) (0, 1, 2, 3, 4, etc.). Chacun de ces blocs peut être modifié en fonction des actions du joueur ou du game state. Chaque itération de bloc est aussi numérotée en commençant par le 0. Un bloc de texte est donc numéroté de deux chiffres, soit la position du bloc et son itération (ex. 0_0, 0_1, 1_2, etc.). Je sais que ça ne fait surement pas de sens à l'écrit, donc voici un exemple qui je pense devrait clarifier (sinon, j'aurai essayé). Lorsqu’une nouvelle quête est reçue, le premier bloc de texte est le 0_0. Le premier "0" signifie que c'est le premier bloc et le deuxième que c'est la première itération de ce bloc. Si une action vient modifier ce bloc de texte, le suivant est numéroté 0_1 (premier bloc de texte, deuxième itération). Si une nouvelle action vient ajouter un bloc de texte sous le premier, ce nouveau bloc est numéroté 1_0. Comme pour le premier bloc, si une action vient modifier ce nouveau bloc, le suivant devient 1_1. En espérant que tout ceci aille du sens. 
+ 
+## Passer le tableau au peigne fin.
+ 
+Après les explications de Dann, nous avons repassé le tableau des quêtes ensemble. Je voulais m'assurer de n'avoir rien oublié. L'un des premiers éléments qui sont ressortis lorsque nous repassions par-dessus les quêtes est qu'il est possible que certains joueurs soient confus quand ils arrivent à Carfax. En effet, la tâche que donne M. Hawkins à Harker est de prendre des photos de la propriété à Purfleet. Même si Harker insinue que la propriété semble parfaite, je me souviens moi-même m'être dit « qu'est-ce que je fais ici? Je dois aller prendre les photos à Purfleet ». Dann était d'accord que cela pouvait porter les joueurs à confusion et nous avons décidé d'ajouter des indications plus claires dans le journal de quête pour cette raison.
+ 
+Un autre élément qui semblait problématique était à quête de Mr Hawkins. Initialement, j'avais rédigé un seul bloc de texte qui évoluait au fil de la quête. Le problème, c'est que pour que cela fonctionne, le joueur devait absolument suivre les étapes dans un l'ordre logique de la quête. De cette façon, si un joueur ne suivait pas le « bon » ordre, les notes de quêtes risquaient d'indiquer des choses que le joueur n'avait pas encore faites, ou à l'inverse, d'afficher un objectif que le joueur aurait déjà complété comme incomplet. Pour remédier à la situation, j'ai décidé de diviser toutes les étapes de la quête en bloc individuel (0_0, 1_0, 2_0, etc.) et de mettre à jour les blocs individuellement lorsque le joueur complétait X ou Y action. 
+ 
+Le dernier élément dont nous avons discuté était de l'impact du dialogue interne de Harker sur les quêtes. Comme je l'ai mentionné dans ma précédente entrée de journal, je ne crois pas que le joueur devrait pouvoir oublier quelque chose dont le personnage qu'il incarne se souvient. Donc, pour toutes les instances où Harker disait quelque chose d'important à « voix haute », j'ai ajouté ces indices aux quêtes. Par exemple, après avoir pris les photos à Carfax, Harker dit quelque chose du genre "I should find who the seller is and send them a telegram". Puisque Harker se parle à lui-même et qu'il devrait s'en rappeler, j'ai ajusté la quête du télégramme et ajouté le bloc 1_0 : "I should find out who the seller is and send them a telegram."
+ 
+## Conclusion
+ 
+Travailler sur le tableau de quête ne me donne pas l'impression de faire beaucoup de progrès puisque le travail est assez monotone et répétitif. Cela étant dit, je pense que la séance d'aujourd'hui était très productive. Dann et moi avons cimenté le fonctionnement du système ainsi que sa nomenclature pour faciliter son intégration. Il me reste quelques quêtes à terminer. Je les terminerai à la prochaine séance.
+
+# Séance 8 - vendredi 26 avril 2024
+ 
+Aujourd'hui, ma mission était de terminer le tableau des quêtes pour. 
+ 
+## Tableau de quêtes, we meet again
+ 
+Je me suis rapidement rendu compte que l'une des choses qui manquaient aux quêtes était une certaine uniformité. En effet, jusqu'à maintenant, la grande majorité des quêtes était écrite, mais elles ne suivaient pas toutes la même forme. Certaines étaient plus détaillées, d'autres plus cryptiques, etc. J'ai donc voulu les uniformiser pour créer une certaine cohésion. Donc, ce que je me suis dit, c'est que chaque quête devait suivre une progression logique dans ses étapes, elles devaient mentionner les éléments importants sans indiquer au joueur exactement quoi et comment faire et elles devaient toutes être claires et concises, puisque le notebook n'est pas très grand. J'ai donc repassé chacune des quêtes pour m'assurer que chaque bloc de texte répondait à ces critères. 
+ 
+Aussi, un nouveau questionnement que j'avais par rapport aux quêtes était l'ordre des mises à jour des notes. Je me demandais comment construire les notes des quêtes pour les rendre les plus intuitives possibles à consulter. C'est quelque chose auquel je n'avais pas pensé lors des dernières séances, mais qui m'a frappé comme étant très important aujourd'hui. Je me suis donc demandé si les blocs de notes devaient s'ajouter les un à la suite des autres, de type "waterfall", ou chaque nouveau bloc de note devait s'ajouter tout en haut et s'empiler sur les précédents, comme un distributeur de PEZ (je n'ai pas trouvé d'autres exemples pour imager ce point)? Je me suis dit que ce qui était vraiment important, c'est que les notes puissent toujours rappeler au joueur ce qu'il fait et pourquoi il le fait. Dans cette optique, j'ai décidé d'y aller avec une formule relativement traditionnelle. Chaque bloque 0_0 (voir l'entrée précédente pour les explications sur le système de notes) deviendrait une description générale de la quête. Les blocs suivants (1_0, 2_0, etc.) serviraient à exposer les informations générales de la quête.
+ 
+### Ex 1 
+ 
+(0_0) - "In exchange for a procedure book, the receptionist wants me to bring her a photo of the rich and stern-looking man whose painting is a the British Museum." (Rappel au joueur que cette quête sert à obtenir un "procedure book")
+ 
+(1_0) - "The museum has a painting of Count Vlad. He does look stern and rich." (Indique au joueur qu'il a trouvé la peinture, sans effacer le bloc 0_0)
+ 
+Cela étant dit, les quêtes plus courtes et/ou plus simples pourraient simplement utiliser des itérations du bloc 0_0 (0_1, 0_2, etc.) pour éviter de surcharger les notes. 
+ 
+### Ex 2 
+ 
+(0_0) - "I received a letter that is not mine. I better bring it to the telegram office." (Indique au joueur que cette quête est en lien avec la lettre qu'il a reçue)
+ 
+(0_1) - "I brought the stray letter to the telegram operator. For some odd reason, he left me in charge of the telegram office. I guess I should stay near the receiver in case a message comes in." (Indique au joueur que cette quête est en lien avec la lettre qu'il a reçue ET indique l'état actuel de la quête)
+ 
+J'ai donc renuméroté toutes les quêtes dans l'optique d'en uniformiser la forme.  
+ 
+Au cours de cette séance, Dann et moi avons aussi eu une discussion sur une potentielle nouvelle mécanique. Dann a eu l'idée d'ajouter une mécanique de notes plus complètes, dans lequel le joueur pourrait noter un titre et y écrire comme dans un bloc-notes ordinaire. Selon lui (et je partage cette opinion), le fait de prendre des notes fait partie du player fantasy et ce serait intéressant de trouver une façon de pouvoir y pourvoir. Cela étant dit, nous ne sommes arrivés à rien de très concluant. Cette potentielle nouvelle mécanique, bien qu'intéressante, semble demander beaucoup de travail. C'est d'ailleurs ce qui nous a portés à se demander, après notre discussion, si ce n'était pas « trop de trouble » pour rien.
+ 
+## Conclusion
+ 
+Une autre semaine a travaillé sur le tableau de quête. Ceci dit, je pense avoir bouché tous les trous (ou du moins, ceux que je voyais). Je comprends mieux comment rédiger les quêtes, comment les garder simples, claires et comment enchainer les blocs de texte dans les notes sans les surcharger. Cependant, j'ai bien hâte de voir l'intégration en jeu et la façon dont le tout fonctionne. J'ai un bon pressentiment, mais le tout reste encore à tester.  
+
+# Séance 9 - vendredi 3 mai 2024
+ 
+Puisque cette séance était ma dernière, ma seule tâche était d'apporter les dernières modifications et ajustements au tableau de quêtes.
+ 
+## Final boss : tableau de quêtes
+ 
+Afin de terminer le tableau, j'ai rapidement joué à une version antérieure du jeu (parce que la version actuelle crache dans les archives) pour me permettre de rédiger les 3 dernières quêtes. Lors de cette séance, la seule question qu'il nous restait à répondre était par rapport aux trois quêtes des propriétés pour M. Hawkins. Pour expliquer très rapidement, ces quêtes demandent au joueur de trouver une propriété pour un acheteur. L'acheteur donne la zone et l'âge de la propriété qu'il souhaite acheter. Pour compléter la quête, le joueur doit consulter la bonne carte (Exeter ou London), noter les vendeurs se trouvant dans la bonne zone et chercher leur dossier dans le classeur. Le problème, c'est qu'il est tout à fait possible que le joueur ne regarde pas la bonne carte ou ne note pas la bonne zone. De la façon dont le système fonctionne actuellement, la note prise par le joueur (peu importe si elle est la bonne ou non) est ajoutée à la note de la quête. Cette situation (qui risque forcément d'arriver) peut générer beaucoup de confusion chez le joueur, voire même de la frustration. Pour remédier à la situation, Dann et moi en sommes venus à la conclusion qu'il faudrait avertir le joueur que la note n'est pas la bonne, en ajoutant un bloc de texte du genre "[note erronée prise par le joueur]. This doesn't look right." Dans le contexte du jeu, c'est un peu contrintuitif de diriger le joueur ainsi. Dans un jeu où on s'attend à ce que le joueur porte attention et prenne les bonnes choses en note, on pourrait avoir l'argument de « s'il fait une erreur, c'est son problème ». Cela étant dit, le plus important en tant de développeur de jeu, c'est de prioriser l'expérience et le plaisir du joueur, et non nos propres attentes envers lui. Aussi, c'est important de minimiser (même retiré si possible) toutes les instances où le joueur peut blâmer le jeu pour quelque chose (même ses propres erreurs). C'est donc pour ces raisons que nous avons pris la décision, dans ce cas précis, de diriger le joueur de façon un peu plus directe s'il advenait qu'il faisait une erreur lors de cette quête en particulier. 
+ 
+Puisque c'était la dernière séance, je n'ai pas entamé autre chose après avoir terminé de remplir le tableau des quêtes. J'ai donc terminé plus tôt. 
+ 
+## Réflexion sur le projet
+ 
+Je me retrouve à rédiger ce journal à la suite de la séance. Je suis très content d'avoir eu la chance de participer au projet, mais une petite partie de moi aurait aimé pouvoir « en faire plus » ou apporter plus. C'est un drôle de sentiment, mais je pense que ça se ressent à travers les blagues visant le fameux tableau de quêtes qui parsèment mes dernières entrées journalistiques. Spécialement pour cette dernière entrée, je vais laisser le temps à la poussière de retomber et prendre un peu de recul. On se revoit dans quelques jours.
+ 
+## 7 mai 2024
+ 
+Bon, quelques jours se sont écoulés et j’ai eu le temps de réfléchir au projet. Je pense que travailler sur Harker's Quest était une excellente expérience qui démontre bien la nature du game design. Je m'explique. Initialement, Dann m'avait proposé de travailler sur le projet pour y apporter une nouvelle perspective et mes connaissances en accessibilité. Lors des premières séances, j'ai travaillé sur divers aspects du jeu et j'avais l'impression de progresser rapidement. J'ai découvert le jeu, Dann et moi avons brainstormé, nous avons souligné des problèmes et nous en avons réglé d'autres. Tout ce mouvement autour du game design est la raison principale pour laquelle j'en ai fait mon métier. C'est un travail itératif, effervescent et qui demande de la créativité. Bref, tout ce que j'aime. En toute transparence, ça faisait longtemps que j'en avais fait. Commencer à travailler sur le projet m'a rappelé à quel point j'aimais ce métier. 
+ 
+Fast forward quelques séances plus tard et je me trouve à travailler sur le système de quête. Le système de quête est une immense partie du jeu. C'est ce qui accompagne le joueur tout au long de l'histoire et l'aide à accomplir les différentes tâches qui lui sont proposées. Ceci étant dit, le fait de ne pas avoir l'impression de progresser aussi rapidement m'a un peu bloqué dans mon élan. Je dis « avoir l'impression » parce que ma perception était biaisée par mes propres attentes envers mon travail. En réalité, je ne progressais pas moins que dans les premières séances, et mon travail n'était pas moins important. Au contraire, je pense que la construction de ce système de quête est la plus grosse contribution que j'aurais pu avoir sur ce projet. Ça a littéralement demandé à Dann d'ajuster tout un système pour pouvoir accommoder mon idée, qui au bout du compte, va rendre (je l'espère) le jeu plus accessible qu'il ne l'était, ce qui était mon but initial. 
+ 
+En toute honnêteté, je pense être un designer assez selfaware. Ce que je veux dire, c'est que je sais que nous, les développeurs de jeux, avons tendance à tomber dans le piège de nos propres ambitions et de parfois vouloir travailler pour nous, et non pour le jeu. Ce que je trouve le plus intéressant de mon expérience sur Harker's Quest, c'est que je suis moi-même tombé dans ce piège. J'étais tellement excité de travailler sur un nouveau projet de jeu qu'à un moment, j'étais « déçu » de ne pas être à la hauteur de mes attentes, de ce que j'aurais aimé apporté et de la quantité de choses que j'aurais aimée apporté, alors que je travaillais sur ce qui est discutablement l'un des éléments les plus importants du jeu. Donc, lorsque je referai face à cette situation au cours de ma carrière, je sais que je vais devoir prendre un pas de recul et mettre mon égo de designer de côté. Ce qui est important, ce n'est pas ce que j'espère faire, c'est ce que j'apporte concrètement au projet sur lequel je travaille, et plus important encore, ce que j'apporte aux futurs joueurs.  
+ 
+## Conclusion
+ 
+Pour conclure, j'ai adoré travailler sur Harker's Quest. Le projet m'intéresse beaucoup, autant dans son contenu, dans sa forme et dans le sujet qu'il traite. Je suis très content d'avoir au l'opportunité d'y travailler et d'avoir eu cette épiphanie (le mot est un peu fort, mais on a rarement l'occasion de l'utiliser, donc j'en profite) suite à mes pratiques. C'est définitivement quelque chose auquel je risque de refaire face et je pense avoir un nouvel outil pour réussi à passer par-dessus. Finalement, Dann est une personne très agréable à travailler et à « bouncer » des idées avec. Je crois qu'ensemble, nous avons réussi à apporter le jeu un cran plus haut et j'ai très hâte de voir ce qu'il va en advenir.
+ 
+### Sur ce, Alec out!
+
+
+
+ 
 
  
 
